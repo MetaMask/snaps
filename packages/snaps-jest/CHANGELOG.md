@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Use `@metamask/type-utils` instead of `@metamask/utils` for moved helpers ([#4238](https://github.com/MetaMask/snaps/pull/4238))
 
+### Fixed
+
+- Move `@metamask/snaps-utils` from `devDependencies` to `dependencies` ([#4181](https://github.com/MetaMask/snaps/issues/4181))
+
 ## [10.2.4]
 
 ### Changed
