@@ -125,4 +125,32 @@ describe('unusedExports', () => {
 
     expect(report).toHaveBeenCalledTimes(0);
   });
+
+  it('does not report if the manifest contains an ignored endowment', async () => {
+    const report = jest.fn();
+    assert(unusedExports.semanticCheck);
+
+    const files = getMockExtendableSnapFiles({
+      manifest: getSnapManifest({
+        initialPermissions: {
+          'endowment:assets': {
+            scopes: ['bip122:000000000019d6689c085ae165831e93'],
+          },
+        },
+      }),
+      manifestPath: __filename,
+    });
+
+    await unusedExports.semanticCheck(files, {
+      report,
+      options: {
+        exports: [],
+        handlerEndowments: {
+          onAssetsLookup: 'endowment:assets',
+        },
+      },
+    });
+
+    expect(report).toHaveBeenCalledTimes(0);
+  });
 });

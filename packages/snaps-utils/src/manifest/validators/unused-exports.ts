@@ -3,7 +3,7 @@ import type { InitialPermissions } from '@metamask/snaps-sdk';
 import type { ValidatorMeta } from '../validator-types';
 
 // Special case endowments that should be ignored.
-const IGNORED_ENDOWMENTS = ['endowment:network-access'];
+const IGNORED_ENDOWMENTS = ['endowment:network-access', 'endowment:assets'];
 
 /**
  * Check if the Snap exports handlers that are not requested in the manifest, or

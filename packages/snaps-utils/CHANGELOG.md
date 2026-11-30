@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Ignore `endowment:assets` in the unused endowments validation, so Snaps can declare the permission without exporting asset handlers ([#4206](https://github.com/MetaMask/snaps/pull/4206))
+
 ## [12.6.4]
 
 ### Changed
