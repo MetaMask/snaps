@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Add `Strikethrough` component, for displaying text with a line through it ([#XXXX](https://github.com/MetaMask/snaps/pull/XXXX))
+
 ## [13.0.1]
 
 ### Fixed

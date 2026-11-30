@@ -69,6 +69,7 @@ import type {
   RowElement,
   SpinnerElement,
   StandardFormattingElement,
+  StrikethroughElement,
   TextElement,
   TooltipElement,
   ValueElement,
@@ -653,9 +654,10 @@ export const BoldStruct: Describe<BoldElement> = element('Bold', {
       if (typeof value === 'string') {
         return string();
       }
+
       // eslint-disable-next-line @typescript-eslint/no-use-before-define
-      return ItalicStruct as unknown as Struct<
-        SnapElement<JsonObject, 'Italic'>
+      return union([ItalicStruct, StrikethroughStruct]) as unknown as Struct<
+        SnapElement<JsonObject, 'Italic' | 'Strikethrough'>
       >;
     }),
   ]),
@@ -671,13 +673,36 @@ export const ItalicStruct: Describe<ItalicElement> = element('Italic', {
         return string();
       }
 
-      return BoldStruct as unknown as Struct<SnapElement<JsonObject, 'Bold'>>;
+      // eslint-disable-next-line @typescript-eslint/no-use-before-define
+      return union([BoldStruct, StrikethroughStruct]) as unknown as Struct<
+        SnapElement<JsonObject, 'Bold' | 'Strikethrough'>
+      >;
     }),
   ]),
 });
 
+/**
+ * A struct for the {@link StrikethroughElement} type.
+ */
+export const StrikethroughStruct: Describe<StrikethroughElement> = element(
+  'Strikethrough',
+  {
+    children: children([
+      selectiveUnion((value) => {
+        if (typeof value === 'string') {
+          return string();
+        }
+
+        return union([BoldStruct, ItalicStruct]) as unknown as Struct<
+          SnapElement<JsonObject, 'Bold' | 'Italic'>
+        >;
+      }),
+    ]),
+  },
+);
+
 export const FormattingStruct: Describe<StandardFormattingElement> = typedUnion(
-  [BoldStruct, ItalicStruct],
+  [BoldStruct, ItalicStruct, StrikethroughStruct],
 );
 
 /**
@@ -872,8 +897,7 @@ export const TextStruct: Describe<TextElement> = element('Text', {
         return string();
       }
       return typedUnion([
-        BoldStruct,
-        ItalicStruct,
+        FormattingStruct,
         LinkStruct,
         IconStruct,
         SkeletonStruct,
@@ -929,8 +953,7 @@ export const TooltipChildStruct = selectiveUnion((value) => {
   }
   return typedUnion([
     TextStruct,
-    BoldStruct,
-    ItalicStruct,
+    FormattingStruct,
     LinkStruct,
     ImageStruct,
     IconStruct,
@@ -945,13 +968,7 @@ export const TooltipContentStruct = selectiveUnion((value) => {
   if (typeof value === 'string') {
     return string();
   }
-  return typedUnion([
-    TextStruct,
-    BoldStruct,
-    ItalicStruct,
-    LinkStruct,
-    IconStruct,
-  ]);
+  return typedUnion([TextStruct, FormattingStruct, LinkStruct, IconStruct]);
 });
 
 /**
@@ -972,8 +989,7 @@ export const BannerStruct: Describe<BannerElement> = element('Banner', {
       LinkStruct,
       IconStruct,
       ButtonStruct,
-      BoldStruct,
-      ItalicStruct,
+      FormattingStruct,
       SkeletonStruct,
     ]),
   ]),
@@ -1034,6 +1050,7 @@ export const BoxChildStruct = typedUnion([
   LinkStruct,
   RowStruct,
   SpinnerStruct,
+  StrikethroughStruct,
   TextStruct,
   TooltipStruct,
   CheckboxStruct,
@@ -1091,6 +1108,7 @@ export const JSXElementStruct: Describe<JSXElement> = typedUnion([
   FormStruct,
   BoldStruct,
   ItalicStruct,
+  StrikethroughStruct,
   AddressStruct,
   BoxStruct,
   CopyableStruct,

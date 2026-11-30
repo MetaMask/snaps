@@ -40,6 +40,7 @@ import {
   AccountSelector,
   DateTimePicker,
   CollapsibleSection,
+  Strikethrough,
 } from './components';
 import {
   AddressStruct,
@@ -84,6 +85,7 @@ import {
   AccountSelectorStruct,
   DateTimePickerStruct,
   CollapsibleSectionStruct,
+  StrikethroughStruct,
 } from './validation';
 
 describe('KeyStruct', () => {
@@ -522,6 +524,41 @@ describe('ItalicStruct', () => {
     </Row>,
   ])('does not validate "%p"', (value) => {
     expect(is(value, ItalicStruct)).toBe(false);
+  });
+});
+
+describe('StrikethroughStruct', () => {
+  it.each([
+    <Strikethrough>hello</Strikethrough>,
+    <Strikethrough key="strikethrough">hello</Strikethrough>,
+    <Strikethrough>
+      <Bold>foo</Bold>
+    </Strikethrough>,
+    <Strikethrough>
+      <Italic>foo</Italic>
+    </Strikethrough>,
+  ])('validates a strikethrough element', (value) => {
+    expect(is(value, StrikethroughStruct)).toBe(true);
+  });
+
+  it.each([
+    'foo',
+    42,
+    null,
+    undefined,
+    {},
+    [],
+    // @ts-expect-error - Invalid props.
+    <Strikethrough />,
+    <Text>foo</Text>,
+    <Box>
+      <Text>foo</Text>
+    </Box>,
+    <Row label="label">
+      <Image src="<svg />" alt="alt" />
+    </Row>,
+  ])('does not validate "%p"', (value) => {
+    expect(is(value, StrikethroughStruct)).toBe(false);
   });
 });
 
@@ -1427,6 +1464,9 @@ describe('TextStruct', () => {
     <Text alignment="end">foo</Text>,
     <Text>
       Hello, <Bold>world</Bold>
+    </Text>,
+    <Text>
+      <Strikethrough>foo</Strikethrough> Free
     </Text>,
     <Text size="sm">foo</Text>,
     <Text fontWeight="medium">foo</Text>,
