@@ -3,7 +3,7 @@
   "description": "E2E test for Snap `watch` command with invalid manifest",
   "proposedName": "E2E Test",
   "source": {
-    "shasum": "Z4Ba1NSUdZt+Y0UalW7DpizvcRZWN6kijwZrReZgHuY=",
+    "shasum": "vc/LbEUB3ZnemMn+FrV4P1FjC1Hy0zds0e3HKqrbgzQ=",
     "location": {
       "npm": {
         "filePath": "bundle.js",
@@ -13,6 +13,6 @@
     }
   },
   "initialPermissions": {},
-  "platformVersion": "13.0.1",
+  "platformVersion": "13.1.0",
   "manifestVersion": "0.1"
 }
