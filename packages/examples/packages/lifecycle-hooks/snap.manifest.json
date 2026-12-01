@@ -7,7 +7,7 @@
     "url": "https://github.com/MetaMask/snaps.git"
   },
   "source": {
-    "shasum": "/mOaMEmdJh3QgfxeQ7vDnalSzLcjGM5bfmiwU8CGI7E=",
+    "shasum": "Mu5HZnbz8X6A+KWRhHIlvC3cKVb3ypsiJlW1OoupYoA=",
     "location": {
       "npm": {
         "filePath": "dist/bundle.js",
@@ -21,6 +21,6 @@
     "snap_notify": {},
     "endowment:lifecycle-hooks": {}
   },
-  "platformVersion": "13.0.1",
+  "platformVersion": "13.1.0",
   "manifestVersion": "0.1"
 }

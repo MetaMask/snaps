@@ -7,7 +7,7 @@
     "url": "https://github.com/MetaMask/snaps.git"
   },
   "source": {
-    "shasum": "SPY1kCCB8CINOLSLjbEbKfBBz16rS4UDAqi9XFBUWs4=",
+    "shasum": "YEZbUoYQ1X70PVZ78Vr7yt1v5YFIMA6qysm76suHh3A=",
     "location": {
       "npm": {
         "filePath": "dist/bundle.js",
@@ -30,6 +30,6 @@
       "actions": ["PhishingController:testOrigin"]
     }
   },
-  "platformVersion": "13.0.1",
+  "platformVersion": "13.1.0",
   "manifestVersion": "0.1"
 }

@@ -206,7 +206,7 @@ describe('checkManifest', () => {
 
     const newManifest = getSnapManifest({
       proposedName: 'Main Snap',
-      shasum: 'kp9F8WgrrDNkyJyb212kRgtEnS6KPjlfKv8rNltpYdc=',
+      shasum: 'QsrqnGqOEfOcpTGf5rmrgKy4bvzV9JNwDNNuF7ql1jY=',
       platformVersion: getPlatformVersion(),
     });
 
