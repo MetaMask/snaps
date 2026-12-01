@@ -7,7 +7,7 @@
     "url": "https://github.com/MetaMask/snaps.git"
   },
   "source": {
-    "shasum": "hWvk52lI//qhVwOITxGlACkwi9pdR+cHC6maY8bMqBU=",
+    "shasum": "JMhQ6KTjZYnIaSGNmAIKg4oNdeaoXjwhY4LF+mwOufg=",
     "location": {
       "npm": {
         "filePath": "dist/bundle.js",
@@ -24,6 +24,6 @@
     "endowment:cronjob": {},
     "snap_dialog": {}
   },
-  "platformVersion": "13.0.1",
+  "platformVersion": "13.1.0",
   "manifestVersion": "0.1"
 }
