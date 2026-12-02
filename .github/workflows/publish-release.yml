@@ -18,7 +18,10 @@ jobs:
     uses: MetaMask/action-npm-publish/.github/workflows/publish.yml@v8
     with:
       build-command: yarn build && yarn workspace @metamask/test-snaps build
-      build-patterns: packages/**/dist
+      build-patterns: |
+        packages/*/dist
+        packages/examples/packages/*/dist
+        packages/examples/packages/invoke-snap/packages/*/dist
     secrets:
       SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
 
