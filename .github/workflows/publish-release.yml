@@ -153,7 +153,6 @@ jobs:
       - id: name-version
         name: Get Slack name and version
         shell: bash
-        if: inputs.slack-subteam != ''
         run: |
           NAME_VERSION_TEXT=$(jq --raw-output '.name + "@" + .version' packages/snaps-execution-environments/package.json)
           NAME_VERSION_TEXT_STRIPPED="${NAME_VERSION_TEXT#@}"
@@ -161,17 +160,11 @@ jobs:
       - id: final-text
         name: Get Slack final text
         shell: bash
-        if: inputs.slack-subteam != ''
         run: |
-          DEFAULT_TEXT="\`${{ steps.name-version.outputs.NAME_VERSION }}\` is awaiting deployment :rocket: \n <https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}/|→ Click here to review deployment>"
-          SUBTEAM_TEXT="${{ inputs.slack-subteam }}"
-          FINAL_TEXT="$DEFAULT_TEXT"
-          if [[ ! "$SUBTEAM_TEXT" == "" ]]; then
-            FINAL_TEXT="<!subteam^$SUBTEAM_TEXT> $DEFAULT_TEXT"
-          fi
+          # S042S7RE4AE is @metamask-npm-publishers
+          FINAL_TEXT="<!subteam^S042S7RE4AE> \`${{ steps.name-version.outputs.NAME_VERSION }}\` is awaiting deployment :rocket: \n <https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}/|→ Click here to review deployment>"
           echo "FINAL_TEXT=$FINAL_TEXT" >> "$GITHUB_OUTPUT"
       - name: Post to a Slack channel
-        if: inputs.slack-subteam != ''
         uses: slackapi/slack-github-action@007b2c3c751a190b6f0f040e47ed024deaa72844
         with:
           payload: |
