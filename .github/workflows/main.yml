@@ -120,11 +120,9 @@ jobs:
     permissions:
       id-token: write
       contents: write
+      pull-requests: read
     uses: ./.github/workflows/publish-release.yml
-    with:
-      slack-subteam: S05RL9W7H54 # @metamask-snaps-publishers
     secrets:
-      NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
       SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
 
   all-jobs-complete:
