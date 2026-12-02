@@ -117,7 +117,7 @@
     "serve-handler": "^6.1.5",
     "ses": "^2.3.0",
     "stream-browserify": "^3.0.0",
-    "terser": "^5.17.7",
+    "terser": "^5.51.3",
     "ts-loader": "^9.5.2",
     "tsconfig-paths-webpack-plugin": "^4.0.1",
     "tsx": "^4.20.3",
