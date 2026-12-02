@@ -1,6 +1,6 @@
 {
   "name": "@metamask/snaps-rpc-methods",
-  "version": "19.0.0",
+  "version": "20.0.0",
   "description": "MetaMask Snaps JSON-RPC method implementations",
   "keywords": [
     "MetaMask",
@@ -58,7 +58,7 @@
   },
   "dependencies": {
     "@metamask/key-tree": "^11.0.0",
-    "@metamask/permission-controller": "^14.1.0",
+    "@metamask/permission-controller": "^15.0.0",
     "@metamask/rpc-errors": "^7.0.3",
     "@metamask/snaps-sdk": "workspace:^",
     "@metamask/snaps-utils": "workspace:^",

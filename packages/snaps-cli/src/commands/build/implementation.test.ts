@@ -256,7 +256,7 @@ describe('build', () => {
             "snap_dialog": {},
           },
           "manifestVersion": "0.1",
-          "platformVersion": "13.0.1",
+          "platformVersion": "13.1.0",
           "proposedName": "@metamask/example-snap",
           "repository": {
             "type": "git",
@@ -271,7 +271,7 @@ describe('build', () => {
                 "registry": "https://registry.npmjs.org",
               },
             },
-            "shasum": "kSaxSr2e/9XzbyVrMyoHSM98ebu9pl5+VLzvCgCsvko=",
+            "shasum": "g+W6h/8sf7SXB9ll3g+ZZP4R7+jfjCTmkg2vF/VMjFY=",
           },
           "version": "1.0.0",
         },

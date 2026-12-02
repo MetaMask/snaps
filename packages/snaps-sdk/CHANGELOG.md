@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [13.1.0]
+
+### Added
+
+- Add `Strikethrough` component, for displaying text with a line through it ([#4207](https://github.com/MetaMask/snaps/pull/4207))
+
 ## [13.0.1]
 
 ### Fixed
@@ -775,7 +781,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial release of this package.
 
-[Unreleased]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-sdk@13.0.1...HEAD
+[Unreleased]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-sdk@13.1.0...HEAD
+[13.1.0]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-sdk@13.0.1...@metamask/snaps-sdk@13.1.0
 [13.0.1]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-sdk@13.0.0...@metamask/snaps-sdk@13.0.1
 [13.0.0]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-sdk@12.1.0...@metamask/snaps-sdk@13.0.0
 [12.1.0]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-sdk@12.0.1...@metamask/snaps-sdk@12.1.0
