@@ -7,12 +7,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Uncategorized
-
-- chore: Bump terser from 5.39.0 to 5.51.3 ([#4215](https://github.com/MetaMask/snaps/pull/4215))
-- chore: Bump lavamoat from 11.1.7 to 11.1.8 ([#4194](https://github.com/MetaMask/snaps/pull/4194))
-- chore: Bump @lavamoat/webpack from 3.0.1 to 3.0.2 ([#4195](https://github.com/MetaMask/snaps/pull/4195))
-
 ## [11.3.4]
 
 ### Changed
