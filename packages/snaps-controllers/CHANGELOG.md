@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [24.0.1]
+
+### Changed
+
+- Bump `@metamask/permission-controller` from `15.0.0` to `16.0.0` ([#4219](https://github.com/MetaMask/snaps/pull/4219))
+
 ## [24.0.0]
 
 ### Changed
@@ -1329,7 +1335,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - The version of the package no longer needs to match the version of all other
     MetaMask Snaps packages.
 
-[Unreleased]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-controllers@24.0.0...HEAD
+[Unreleased]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-controllers@24.0.1...HEAD
+[24.0.1]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-controllers@24.0.0...@metamask/snaps-controllers@24.0.1
 [24.0.0]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-controllers@23.0.1...@metamask/snaps-controllers@24.0.0
 [23.0.1]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-controllers@23.0.0...@metamask/snaps-controllers@23.0.1
 [23.0.0]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-controllers@22.0.1...@metamask/snaps-controllers@23.0.0
