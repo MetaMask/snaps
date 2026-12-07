@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Uncategorized
+
+- chore: Bump @metamask/permission-controller from 15.0.0 to 16.0.0 ([#4219](https://github.com/MetaMask/snaps/pull/4219))
+
 ## [24.0.0]
 
 ### Changed

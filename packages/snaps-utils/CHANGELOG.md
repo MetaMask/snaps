@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Uncategorized
+
+- chore: Bump fast-xml-parser from 5.5.6 to 5.12.1 ([#4213](https://github.com/MetaMask/snaps/pull/4213))
+- chore: Bump @metamask/permission-controller from 15.0.0 to 16.0.0 ([#4219](https://github.com/MetaMask/snaps/pull/4219))
+- Release 175.0.0 ([#4208](https://github.com/MetaMask/snaps/pull/4208))
+
 ### Fixed
 
 - Decode HTML character references in Markdown link destinations in `validateTextLinks` ([#4220](https://github.com/MetaMask/snaps/pull/4220))
