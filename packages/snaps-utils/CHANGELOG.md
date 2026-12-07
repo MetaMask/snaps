@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Decode HTML character references in Markdown link destinations in `validateTextLinks` ([#XXXX](https://github.com/MetaMask/snaps/pull/XXXX))
+
 ## [12.6.4]
 
 ### Changed
