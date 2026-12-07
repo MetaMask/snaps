@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [12.6.5]
+
+### Changed
+
+- Bump `fast-xml-parser` from `5.5.6` to `5.12.1` ([#4213](https://github.com/MetaMask/snaps/pull/4213))
+- Bump `@metamask/permission-controller` from `15.0.0` to `16.0.0` ([#4219](https://github.com/MetaMask/snaps/pull/4219))
+
 ### Fixed
 
 - Decode HTML character references in Markdown link destinations in `validateTextLinks` ([#4220](https://github.com/MetaMask/snaps/pull/4220))
@@ -898,7 +905,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - The version of the package no longer needs to match the version of all other
     MetaMask Snaps packages.
 
-[Unreleased]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-utils@12.6.4...HEAD
+[Unreleased]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-utils@12.6.5...HEAD
+[12.6.5]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-utils@12.6.4...@metamask/snaps-utils@12.6.5
 [12.6.4]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-utils@12.6.3...@metamask/snaps-utils@12.6.4
 [12.6.3]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-utils@12.6.2...@metamask/snaps-utils@12.6.3
 [12.6.2]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-utils@12.6.1...@metamask/snaps-utils@12.6.2
