@@ -905,6 +905,29 @@ describe('validateTextLinks', () => {
       validateTextLinks('[test](foo.bar)', () => false, jest.fn()),
     ).toThrow('Invalid URL: Unable to parse URL.');
   });
+
+  it.each([
+    ['https://www&#46;metamask.lt', 'https://www.metamask.lt/'],
+    ['https://www&#x2e;metamask.lt', 'https://www.metamask.lt/'],
+    ['https://www&period;metamask.lt', 'https://www.metamask.lt/'],
+    ['https://www%2Emetamask%2Elt', 'https://www.metamask.lt/'],
+    ['https&#58;//www.metamask.lt', 'https://www.metamask.lt/'],
+    ['https://www.metamask.lt&#47;path', 'https://www.metamask.lt/path'],
+    [
+      'https://www.metamask.lt/?a=1&amp;b=2',
+      'https://www.metamask.lt/?a=1&b=2',
+    ],
+    ['https://www.metamask.lt/?a&#61;1', 'https://www.metamask.lt/?a=1'],
+    ['&#104;ttps://&#119;ww&#46;metamask&#46;lt', 'https://www.metamask.lt/'],
+  ])('supports encoded URLs: %s', (encodedUrl, decodedUrl) => {
+    const isOnPhishingList = jest.fn().mockReturnValue(true);
+
+    expect(() =>
+      validateTextLinks(`[test](${encodedUrl})`, isOnPhishingList, jest.fn()),
+    ).toThrow('Invalid URL: The specified URL is not allowed.');
+
+    expect(isOnPhishingList).toHaveBeenCalledWith(decodedUrl);
+  });
 });
 
 describe('validateAssetSelector', () => {

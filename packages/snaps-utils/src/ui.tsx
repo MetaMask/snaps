@@ -36,6 +36,7 @@ import {
   hasProperty,
   isPlainObject,
 } from '@metamask/utils';
+import { decodeHTML } from 'entities';
 import { lexer, walkTokens } from 'marked';
 import type { Token, Tokens } from 'marked';
 
@@ -310,6 +311,10 @@ export function getJsxElementFromComponent(
 /**
  * Extract all links from a Markdown text string using the `marked` lexer.
  *
+ * The `marked` lexer does not decode HTML character references (e.g.,
+ * `&#46;`) in link destinations, unlike CommonMark-compliant parsers, so the
+ * `href` of each link is decoded here.
+ *
  * @param text - The markdown text string.
  * @returns A list of URLs linked to in the string.
  */
@@ -323,7 +328,8 @@ function getMarkdownLinks(text: string) {
   // eslint-disable-next-line @typescript-eslint/no-floating-promises
   walkTokens(tokens, (token) => {
     if (token.type === 'link') {
-      links.push(token as Tokens.Link);
+      const link = token as Tokens.Link;
+      links.push({ ...link, href: decodeHTML(link.href) });
     }
   });
 
