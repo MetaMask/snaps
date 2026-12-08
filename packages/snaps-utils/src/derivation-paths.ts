@@ -211,7 +211,10 @@ export function getSnapDerivationPathName(
   const pathMetadata = SNAPS_DERIVATION_PATHS.find(
     (derivationPath) =>
       derivationPath.curve === curve &&
-      isDerivationPathEqual(derivationPath.path, path.slice(0, derivationPath.path.length)),
+      isDerivationPathEqual(
+        derivationPath.path,
+        path.slice(0, derivationPath.path.length),
+      ),
   );
 
   if (pathMetadata) {
