@@ -22,6 +22,33 @@ describe('getSnapDerivationPathName', () => {
     ).toBe('Cardano');
   });
 
+  it('returns a name for paths that use more indices than the known path', () => {
+    expect(
+      getSnapDerivationPathName(['m', `44'`, `501'`, `0'`, `0'`], 'ed25519'),
+    ).toBe('Solana');
+
+    expect(
+      getSnapDerivationPathName(['m', `44'`, `784'`, `1'`], 'ed25519'),
+    ).toBe('Sui');
+
+    expect(
+      getSnapDerivationPathName(
+        ['m', `1852'`, `1815'`, `0'`, `0`, `0`],
+        'ed25519Bip32',
+      ),
+    ).toBe('Cardano');
+  });
+
+  it('does not match a known path with a different curve or index', () => {
+    expect(
+      getSnapDerivationPathName(['m', `44'`, `784'`, `0'`], 'ed25519Bip32'),
+    ).toBeNull();
+
+    expect(
+      getSnapDerivationPathName(['m', `44'`, `785'`, `0'`], 'ed25519'),
+    ).toBeNull();
+  });
+
   it('returns a name from the SLIP44 list where applicable', () => {
     expect(
       getSnapDerivationPathName(['m', `44'`, `60'`, `0'`], 'secp256k1'),
