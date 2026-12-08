@@ -1,4 +1,20 @@
-import { isDerivationPathEqual } from './array';
+import { isDerivationPathEqual, isEqual } from './array';
+
+describe('isEqual', () => {
+  it('returns true for arrays with equal elements', () => {
+    expect(isEqual([], [])).toBe(true);
+    expect(isEqual(['a', 'b', 'c'], ['a', 'b', 'c'])).toBe(true);
+  });
+
+  it('returns false for arrays with different elements', () => {
+    expect(isEqual(['a', 'b', 'c'], ['a', 'b', 'd'])).toBe(false);
+  });
+
+  it('returns false for arrays with different lengths', () => {
+    expect(isEqual(['a', 'b'], ['a', 'b', 'c'])).toBe(false);
+    expect(isEqual(['a', 'b', 'c'], ['a', 'b'])).toBe(false);
+  });
+});
 
 describe('isDerivationPathEqual', () => {
   it.each([
