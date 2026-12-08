@@ -89,7 +89,7 @@
     "@metamask/messenger": "^3.0.0",
     "@metamask/object-multiplex": "^2.1.0",
     "@metamask/permission-controller": "^16.0.0",
-    "@metamask/post-message-stream": "^10.0.0",
+    "@metamask/post-message-stream": "^10.0.1",
     "@metamask/rpc-errors": "^7.0.3",
     "@metamask/snaps-registry": "^4.0.0",
     "@metamask/snaps-rpc-methods": "workspace:^",
