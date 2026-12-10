@@ -134,8 +134,8 @@ describe('SnapRegistryController', () => {
 
   it('can get entries from the registry', async () => {
     fetchMock
-      .mockResponseOnce(JSON.stringify(MOCK_DATABASE))
-      .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE));
+      .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE))
+      .mockResponseOnce(JSON.stringify(MOCK_DATABASE));
 
     const { messenger } = getRegistry();
     const result = await messenger.call('SnapRegistryController:get', {
@@ -155,8 +155,10 @@ describe('SnapRegistryController', () => {
   it('returns unverified for non existing snaps', async () => {
     // Empty database
     fetchMock
-      .mockResponseOnce(JSON.stringify({ verifiedSnaps: {}, blockedSnaps: [] }))
-      .mockResponseOnce(JSON.stringify(MOCK_EMPTY_SIGNATURE_FILE));
+      .mockResponseOnce(JSON.stringify(MOCK_EMPTY_SIGNATURE_FILE))
+      .mockResponseOnce(
+        JSON.stringify({ verifiedSnaps: {}, blockedSnaps: [] }),
+      );
 
     const { messenger } = getRegistry();
     const result = await messenger.call('SnapRegistryController:get', {
@@ -175,8 +177,8 @@ describe('SnapRegistryController', () => {
 
   it('returns unverified for non existing versions', async () => {
     fetchMock
-      .mockResponseOnce(JSON.stringify(MOCK_DATABASE))
-      .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE));
+      .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE))
+      .mockResponseOnce(JSON.stringify(MOCK_DATABASE));
 
     const { messenger } = getRegistry();
     const result = await messenger.call('SnapRegistryController:get', {
@@ -195,8 +197,8 @@ describe('SnapRegistryController', () => {
 
   it('returns unverified if existing snap doesnt match checksum', async () => {
     fetchMock
-      .mockResponseOnce(JSON.stringify(MOCK_DATABASE))
-      .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE));
+      .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE))
+      .mockResponseOnce(JSON.stringify(MOCK_DATABASE));
 
     const { messenger } = getRegistry();
     const result = await messenger.call('SnapRegistryController:get', {
@@ -215,8 +217,8 @@ describe('SnapRegistryController', () => {
 
   it('returns blocked if snap checksum is on blocklist', async () => {
     fetchMock
-      .mockResponseOnce(JSON.stringify(MOCK_DATABASE))
-      .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE));
+      .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE))
+      .mockResponseOnce(JSON.stringify(MOCK_DATABASE));
 
     const { messenger } = getRegistry();
     const result = await messenger.call('SnapRegistryController:get', {
@@ -236,8 +238,8 @@ describe('SnapRegistryController', () => {
 
   it('returns blocked if snap version range is on blocklist', async () => {
     fetchMock
-      .mockResponseOnce(JSON.stringify(MOCK_DATABASE))
-      .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE));
+      .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE))
+      .mockResponseOnce(JSON.stringify(MOCK_DATABASE));
 
     const { messenger } = getRegistry();
     const result = await messenger.call('SnapRegistryController:get', {
@@ -257,8 +259,8 @@ describe('SnapRegistryController', () => {
 
   it('refetches the database on allowlist miss if configured', async () => {
     fetchMock
-      .mockResponseOnce(JSON.stringify(MOCK_DATABASE))
-      .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE));
+      .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE))
+      .mockResponseOnce(JSON.stringify(MOCK_DATABASE));
 
     const { messenger } = getRegistry({
       refetchOnAllowlistMiss: true,
@@ -283,8 +285,8 @@ describe('SnapRegistryController', () => {
 
   it('returns verified for compatible Snaps', async () => {
     fetchMock
-      .mockResponseOnce(JSON.stringify(MOCK_DATABASE_COMPATIBILITY))
-      .mockResponseOnce(JSON.stringify(MOCK_COMPATIBILITY_SIGNATURE_FILE));
+      .mockResponseOnce(JSON.stringify(MOCK_COMPATIBILITY_SIGNATURE_FILE))
+      .mockResponseOnce(JSON.stringify(MOCK_DATABASE_COMPATIBILITY));
 
     const { messenger } = getRegistry();
     const result = await messenger.call('SnapRegistryController:get', {
@@ -303,8 +305,8 @@ describe('SnapRegistryController', () => {
 
   it('returns unverified for non compatible Snaps', async () => {
     fetchMock
-      .mockResponseOnce(JSON.stringify(MOCK_DATABASE_COMPATIBILITY))
-      .mockResponseOnce(JSON.stringify(MOCK_COMPATIBILITY_SIGNATURE_FILE));
+      .mockResponseOnce(JSON.stringify(MOCK_COMPATIBILITY_SIGNATURE_FILE))
+      .mockResponseOnce(JSON.stringify(MOCK_DATABASE_COMPATIBILITY));
 
     const { messenger } = getRegistry();
     const result = await messenger.call('SnapRegistryController:get', {
@@ -415,8 +417,8 @@ describe('SnapRegistryController', () => {
 
   it('returns unavailable if signature is invalid', async () => {
     fetchMock
-      .mockResponseOnce(JSON.stringify(MOCK_DATABASE))
-      .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE));
+      .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE))
+      .mockResponseOnce(JSON.stringify(MOCK_DATABASE));
 
     const { messenger } = getRegistry({
       publicKey:
@@ -440,8 +442,8 @@ describe('SnapRegistryController', () => {
   describe('resolveVersion', () => {
     it('resolves to an allowlisted version', async () => {
       fetchMock
-        .mockResponseOnce(JSON.stringify(MOCK_DATABASE))
-        .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE));
+        .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE))
+        .mockResponseOnce(JSON.stringify(MOCK_DATABASE));
 
       const { messenger } = getRegistry();
       const result = await messenger.call(
@@ -455,8 +457,8 @@ describe('SnapRegistryController', () => {
 
     it('resolves to a compatible allowlisted version', async () => {
       fetchMock
-        .mockResponseOnce(JSON.stringify(MOCK_DATABASE_COMPATIBILITY))
-        .mockResponseOnce(JSON.stringify(MOCK_COMPATIBILITY_SIGNATURE_FILE));
+        .mockResponseOnce(JSON.stringify(MOCK_COMPATIBILITY_SIGNATURE_FILE))
+        .mockResponseOnce(JSON.stringify(MOCK_DATABASE_COMPATIBILITY));
 
       const { messenger } = getRegistry();
       const result = await messenger.call(
@@ -470,8 +472,8 @@ describe('SnapRegistryController', () => {
 
     it('resolves to the latest allowlisted version if compatible', async () => {
       fetchMock
-        .mockResponseOnce(JSON.stringify(MOCK_DATABASE_COMPATIBILITY))
-        .mockResponseOnce(JSON.stringify(MOCK_COMPATIBILITY_SIGNATURE_FILE));
+        .mockResponseOnce(JSON.stringify(MOCK_COMPATIBILITY_SIGNATURE_FILE))
+        .mockResponseOnce(JSON.stringify(MOCK_DATABASE_COMPATIBILITY));
 
       const { messenger } = getRegistry({
         clientConfig: { type: 'extension', version: '15.0.0' as SemVerVersion },
@@ -505,8 +507,8 @@ describe('SnapRegistryController', () => {
 
     it('returns version range if resolved version is not on the allowlist', async () => {
       fetchMock
-        .mockResponseOnce(JSON.stringify(MOCK_DATABASE))
-        .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE));
+        .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE))
+        .mockResponseOnce(JSON.stringify(MOCK_DATABASE));
 
       const range = '^1.2.0' as SemVerRange;
       const { messenger } = getRegistry();
@@ -521,8 +523,8 @@ describe('SnapRegistryController', () => {
 
     it('refetches the database on allowlist miss if configured', async () => {
       fetchMock
-        .mockResponseOnce(JSON.stringify(MOCK_DATABASE))
-        .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE));
+        .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE))
+        .mockResponseOnce(JSON.stringify(MOCK_DATABASE));
 
       const { messenger } = getRegistry({
         refetchOnAllowlistMiss: true,
@@ -542,8 +544,8 @@ describe('SnapRegistryController', () => {
 
     it('refetches the database on allowlist version miss if configured', async () => {
       fetchMock
-        .mockResponseOnce(JSON.stringify(MOCK_DATABASE))
-        .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE));
+        .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE))
+        .mockResponseOnce(JSON.stringify(MOCK_DATABASE));
 
       const { messenger } = getRegistry({
         refetchOnAllowlistMiss: true,
@@ -580,8 +582,8 @@ describe('SnapRegistryController', () => {
   describe('getMetadata', () => {
     it('returns the metadata for a verified snap', async () => {
       fetchMock
-        .mockResponseOnce(JSON.stringify(MOCK_DATABASE))
-        .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE));
+        .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE))
+        .mockResponseOnce(JSON.stringify(MOCK_DATABASE));
 
       const { messenger } = getRegistry();
       await messenger.call('SnapRegistryController:requestUpdate');
@@ -597,8 +599,8 @@ describe('SnapRegistryController', () => {
 
     it('returns null for a non-verified snap', async () => {
       fetchMock
-        .mockResponseOnce(JSON.stringify(MOCK_DATABASE))
-        .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE));
+        .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE))
+        .mockResponseOnce(JSON.stringify(MOCK_DATABASE));
 
       const { messenger } = getRegistry();
       await messenger.call('SnapRegistryController:requestUpdate');
@@ -614,8 +616,8 @@ describe('SnapRegistryController', () => {
   describe('requestPeriodicUpdate', () => {
     it('fetches the registry if it has never been fetched', async () => {
       fetchMock
-        .mockResponseOnce(JSON.stringify(MOCK_DATABASE))
-        .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE));
+        .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE))
+        .mockResponseOnce(JSON.stringify(MOCK_DATABASE));
 
       const { messenger } = getRegistry();
       await messenger.call('SnapRegistryController:requestPeriodicUpdate');
@@ -642,10 +644,8 @@ describe('SnapRegistryController', () => {
       expect(listener).toHaveBeenCalledWith(false);
     });
 
-    it('fetches the registry if the last update was older than the periodic threshold', async () => {
-      fetchMock
-        .mockResponseOnce(JSON.stringify(MOCK_DATABASE))
-        .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE));
+    it('fetches the signature if the last update was older than the periodic threshold', async () => {
+      fetchMock.mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE));
 
       const { messenger } = getRegistry({
         state: {
@@ -657,15 +657,15 @@ describe('SnapRegistryController', () => {
       });
       await messenger.call('SnapRegistryController:requestPeriodicUpdate');
 
-      expect(fetchMock).toHaveBeenCalledTimes(2);
+      expect(fetchMock).toHaveBeenCalledTimes(1);
     });
   });
 
   describe('update', () => {
     it('updates the database', async () => {
       fetchMock
-        .mockResponseOnce(JSON.stringify(MOCK_DATABASE))
-        .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE));
+        .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE))
+        .mockResponseOnce(JSON.stringify(MOCK_DATABASE));
 
       const { messenger } = getRegistry();
       await messenger.call('SnapRegistryController:requestUpdate');
@@ -673,12 +673,10 @@ describe('SnapRegistryController', () => {
       expect(fetchMock).toHaveBeenCalledTimes(2);
     });
 
-    it('skips update if the signature matches the existing one', async () => {
+    it('skips fetching the registry if the signature matches the existing one', async () => {
       const spy = jest.spyOn(globalThis.crypto.subtle, 'digest');
 
-      fetchMock
-        .mockResponseOnce(JSON.stringify(MOCK_DATABASE))
-        .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE));
+      fetchMock.mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE));
 
       const { messenger } = getRegistry({
         state: {
@@ -690,14 +688,14 @@ describe('SnapRegistryController', () => {
       });
       await messenger.call('SnapRegistryController:requestUpdate');
 
-      expect(fetchMock).toHaveBeenCalledTimes(2);
+      expect(fetchMock).toHaveBeenCalledTimes(1);
       expect(spy).not.toHaveBeenCalled();
     });
 
     it('does not fetch if a second call is made under the threshold', async () => {
       fetchMock
-        .mockResponseOnce(JSON.stringify(MOCK_DATABASE))
-        .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE));
+        .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE))
+        .mockResponseOnce(JSON.stringify(MOCK_DATABASE));
 
       const { messenger } = getRegistry();
       await messenger.call('SnapRegistryController:requestUpdate');
@@ -708,8 +706,8 @@ describe('SnapRegistryController', () => {
 
     it('does not fetch twice with parallel promises', async () => {
       fetchMock
-        .mockResponseOnce(JSON.stringify(MOCK_DATABASE))
-        .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE));
+        .mockResponseOnce(JSON.stringify(MOCK_SIGNATURE_FILE))
+        .mockResponseOnce(JSON.stringify(MOCK_DATABASE));
 
       const { messenger } = getRegistry();
       await Promise.all([
