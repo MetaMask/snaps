@@ -258,11 +258,7 @@ export class SnapRegistryController extends BaseController<
     }
 
     try {
-      const [database, signature] = await Promise.all([
-        this.#safeFetch(this.#url.registry),
-        this.#safeFetch(this.#url.signature),
-      ]);
-
+      const signature = await this.#safeFetch(this.#url.signature);
       const signatureJson = JSON.parse(signature);
 
       // If the signature matches the existing state, we can skip verification and don't need to update the database.
@@ -275,6 +271,7 @@ export class SnapRegistryController extends BaseController<
         return;
       }
 
+      const database = await this.#safeFetch(this.#url.registry);
       await this.#verifySignature(database, signatureJson);
 
       this.update((state) => {
