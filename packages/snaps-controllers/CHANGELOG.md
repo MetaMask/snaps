@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [24.0.2]
+
+### Changed
+
+- Bump `@metamask/utils` from `12.0.2` to `12.1.0` ([#4209](https://github.com/MetaMask/snaps/pull/4209))
+
+### Fixed
+
+- Fetch registry signature before registry ([#4226](https://github.com/MetaMask/snaps/pull/4226))
+  - This removes an unnecessary network request if the registry has not changed since the last fetch.
+
 ## [24.0.1]
 
 ### Changed
@@ -1335,7 +1346,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - The version of the package no longer needs to match the version of all other
     MetaMask Snaps packages.
 
-[Unreleased]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-controllers@24.0.1...HEAD
+[Unreleased]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-controllers@24.0.2...HEAD
+[24.0.2]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-controllers@24.0.1...@metamask/snaps-controllers@24.0.2
 [24.0.1]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-controllers@24.0.0...@metamask/snaps-controllers@24.0.1
 [24.0.0]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-controllers@23.0.1...@metamask/snaps-controllers@24.0.0
 [23.0.1]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-controllers@23.0.0...@metamask/snaps-controllers@23.0.1
