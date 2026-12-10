@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Uncategorized
+
+- chore: Bump @metamask/utils from 12.0.2 to 12.1.0 ([#4209](https://github.com/MetaMask/snaps/pull/4209))
+- fix(snaps-utils): Match longer derivation paths ([#4225](https://github.com/MetaMask/snaps/pull/4225))
+
 ## [12.6.5]
 
 ### Changed

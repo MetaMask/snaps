@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Uncategorized
+
+- chore: Bump @metamask/utils from 12.0.2 to 12.1.0 ([#4209](https://github.com/MetaMask/snaps/pull/4209))
+- chore: Bump MetaMask dependencies ([#4179](https://github.com/MetaMask/snaps/pull/4179))
+- chore: Bump @metamask/auto-changelog from 6.2.1 to 7.0.1 ([#4170](https://github.com/MetaMask/snaps/pull/4170))
+- chore: Bump @metamask/utils from 11.11.0 to 12.0.0 ([#4122](https://github.com/MetaMask/snaps/pull/4122))
+- chore: Bump TypeScript to 5.8 ([#4141](https://github.com/MetaMask/snaps/pull/4141))
+
 ## [3.6.0]
 
 ### Changed

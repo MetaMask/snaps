@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Uncategorized
+
+- fix(snaps-controllers): fetch registry signature before registry ([#4226](https://github.com/MetaMask/snaps/pull/4226))
+- chore: Bump @metamask/utils from 12.0.2 to 12.1.0 ([#4209](https://github.com/MetaMask/snaps/pull/4209))
+
 ## [24.0.1]
 
 ### Changed
