@@ -9,12 +9,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [20.0.1]
 
-### Uncategorized
+### Changed
 
-- chore: Bump @metamask/json-rpc-engine from 11.0.0 to 11.1.0 ([#4233](https://github.com/MetaMask/snaps/pull/4233))
-- fix(snaps-rpc-methods): block `SignatureController` and `TransactionController` in `snap_messengerCall` ([#4234](https://github.com/MetaMask/snaps/pull/4234))
-- chore: Bump @metamask/utils from 12.0.2 to 12.1.0 ([#4209](https://github.com/MetaMask/snaps/pull/4209))
-- chore: Bump @metamask/permission-controller from 15.0.0 to 16.0.0 ([#4219](https://github.com/MetaMask/snaps/pull/4219))
+- Bump `@metamask/json-rpc-engine` from `11.0.0` to `11.1.0` ([#4233](https://github.com/MetaMask/snaps/pull/4233))
+- Bump `@metamask/utils` from `12.0.2` to `12.1.0` ([#4209](https://github.com/MetaMask/snaps/pull/4209))
+- Bump `@metamask/permission-controller` from `15.0.0` to `16.0.0` ([#4219](https://github.com/MetaMask/snaps/pull/4219))
+
+### Fixed
+
+- Block `SignatureController` and `TransactionController` in `snap_messengerCall` ([#4234](https://github.com/MetaMask/snaps/pull/4234))
 
 ## [20.0.0]
 
