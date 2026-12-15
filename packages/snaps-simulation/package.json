@@ -56,7 +56,7 @@
   },
   "dependencies": {
     "@metamask/chain-agnostic-permission": "^3.0.0",
-    "@metamask/json-rpc-engine": "^11.0.0",
+    "@metamask/json-rpc-engine": "^11.1.0",
     "@metamask/json-rpc-middleware-stream": "^9.0.0",
     "@metamask/key-tree": "^11.0.0",
     "@metamask/messenger": "^3.0.0",
