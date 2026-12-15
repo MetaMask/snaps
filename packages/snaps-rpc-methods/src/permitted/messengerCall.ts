@@ -55,6 +55,8 @@ const BLOCKED_MESSENGER_CLIENTS = [
   'MultichainRoutingService',
   'ExecutionService',
   'SnapRegistryController',
+  'SignatureController',
+  'TransactionController',
 ];
 
 const MessengerCallParametersStruct = object({
