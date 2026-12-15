@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Uncategorized
+
+- chore: Bump @metamask/json-rpc-engine from 11.0.0 to 11.1.0 ([#4233](https://github.com/MetaMask/snaps/pull/4233))
+- chore: Bump @metamask/utils from 12.0.2 to 12.1.0 ([#4209](https://github.com/MetaMask/snaps/pull/4209))
+- chore: Bump @metamask/permission-controller from 15.0.0 to 16.0.0 ([#4219](https://github.com/MetaMask/snaps/pull/4219))
+
 ## [4.3.4]
 
 ### Changed
