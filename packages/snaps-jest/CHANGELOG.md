@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Use `@metamask/type-utils` instead of `@metamask/utils` for moved helpers ([#4238](https://github.com/MetaMask/snaps/pull/4238))
+
 ## [10.2.4]
 
 ### Changed
