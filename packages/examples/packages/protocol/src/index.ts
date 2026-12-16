@@ -2,7 +2,7 @@ import {
   MethodNotFoundError,
   type OnProtocolRequestHandler,
 } from '@metamask/snaps-sdk';
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 
 const API_URL = 'https://api.devnet.solana.com';
 

@@ -3,7 +3,7 @@ import {
   BasePostMessageStream,
   isValidStreamMessage,
 } from '@metamask/post-message-stream';
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 
 export type WebViewInterface = {
   injectJavaScript(js: string): void;

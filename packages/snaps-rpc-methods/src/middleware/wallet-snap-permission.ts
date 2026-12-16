@@ -3,7 +3,7 @@ import type {
   JsonRpcMiddleware,
 } from '@metamask/json-rpc-engine/v2';
 import { rpcErrors } from '@metamask/rpc-errors';
-import type { Json } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
 
 import { WALLET_SNAP_PERMISSION_KEY } from '../restricted';
 

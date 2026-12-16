@@ -1,3 +1,4 @@
+import { stringToBytes } from '@metamask/byte-utils';
 import {
   Caip25CaveatType,
   Caip25EndowmentPermissionName,
@@ -16,7 +17,6 @@ import {
   getSnapManifest,
   MOCK_SNAP_ID,
 } from '@metamask/snaps-utils/test-utils';
-import { stringToBytes } from '@metamask/utils';
 
 import { DEFAULT_ALTERNATIVE_SRP, DEFAULT_SRP } from './constants';
 import { MOCK_CAVEAT } from './middleware/multichain/test-utils';

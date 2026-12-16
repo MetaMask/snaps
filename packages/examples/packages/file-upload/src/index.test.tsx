@@ -1,6 +1,6 @@
 import { expect } from '@jest/globals';
+import { bytesToBase64, stringToBytes } from '@metamask/byte-utils';
 import { installSnap } from '@metamask/snaps-jest';
-import { bytesToBase64, stringToBytes } from '@metamask/utils';
 
 import { UploadedFiles, UploadForm } from './components';
 

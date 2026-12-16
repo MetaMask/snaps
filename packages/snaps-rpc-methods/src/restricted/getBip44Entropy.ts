@@ -13,7 +13,7 @@ import type {
   GetBip44EntropyResult,
 } from '@metamask/snaps-sdk';
 import { SnapCaveatType } from '@metamask/snaps-utils';
-import type { NonEmptyArray } from '@metamask/utils';
+import type { NonEmptyArray } from '@metamask/type-utils';
 
 import type { KeyringControllerWithKeyringV2UnsafeAction } from '../types';
 import type { MethodHooksObject } from '../utils';

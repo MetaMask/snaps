@@ -1,3 +1,4 @@
+import { bytesToHex, valueToBytes } from '@metamask/byte-utils';
 import { NotificationType, enumValue } from '@metamask/snaps-sdk';
 import { JSXElementStruct } from '@metamask/snaps-sdk/jsx';
 import { TrackableErrorStruct } from '@metamask/snaps-utils';
@@ -20,13 +21,7 @@ import {
   type,
   boolean,
 } from '@metamask/superstruct';
-import {
-  assertStruct,
-  bytesToHex,
-  JsonStruct,
-  StrictHexStruct,
-  valueToBytes,
-} from '@metamask/utils';
+import { assertStruct, JsonStruct, StrictHexStruct } from '@metamask/utils';
 import { randomBytes } from 'crypto';
 
 import type { SnapResponse, SnapResponseWithInterface } from './types';

@@ -1,4 +1,4 @@
-import { AssertionError } from '@metamask/utils';
+import { AssertionError } from '@metamask/type-utils';
 import type { StateMachine } from '@xstate/fsm';
 import { createMachine, interpret } from '@xstate/fsm';
 import type { InitEvent } from '@xstate/fsm/lib/types';

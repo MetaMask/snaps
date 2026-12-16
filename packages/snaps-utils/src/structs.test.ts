@@ -12,7 +12,7 @@ import {
   array,
   is,
 } from '@metamask/superstruct';
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 import { bold, green, red } from 'chalk';
 
 import { RpcOriginsStruct } from './json-rpc';

@@ -1,4 +1,5 @@
-import type { CaipAccountId, CaipChainId, Json } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import type { CaipAccountId, CaipChainId } from '@metamask/utils';
 
 /**
  * The scopes object for a given session.

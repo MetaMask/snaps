@@ -13,18 +13,13 @@ import type {
 } from '@metamask/snaps-sdk';
 import type { InternalAccount } from '@metamask/snaps-utils';
 import { HandlerType } from '@metamask/snaps-utils';
+import { assert, hasProperty, isObject } from '@metamask/type-utils';
 import type {
   CaipAccountId,
   CaipChainId,
   JsonRpcParams,
 } from '@metamask/utils';
-import {
-  assert,
-  hasProperty,
-  isObject,
-  KnownCaipNamespace,
-  parseCaipAccountId,
-} from '@metamask/utils';
+import { KnownCaipNamespace, parseCaipAccountId } from '@metamask/utils';
 import { nanoid } from 'nanoid';
 
 import type { MultichainRoutingServiceMethodActions } from './MultichainRoutingService-method-action-types';

@@ -1,5 +1,6 @@
 import { validate } from '@metamask/superstruct';
-import type { Json, SemVerVersion, SemVerRange } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import type { SemVerVersion, SemVerRange } from '@metamask/utils';
 import { VersionRangeStruct } from '@metamask/utils';
 import { maxSatisfying as maxSatisfyingSemver } from 'semver';
 

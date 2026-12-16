@@ -9,12 +9,11 @@ import {
   normalizeRelative,
   parseJson,
 } from '@metamask/snaps-utils';
+import { assert, isObject } from '@metamask/type-utils';
 import type { SemVerRange, SemVerVersion } from '@metamask/utils';
 import {
-  assert,
   assertIsSemVerVersion,
   assertStruct,
-  isObject,
   isValidSemVerVersion,
 } from '@metamask/utils';
 import concat from 'concat-stream';

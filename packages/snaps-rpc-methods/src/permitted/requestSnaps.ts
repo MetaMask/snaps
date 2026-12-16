@@ -20,8 +20,9 @@ import {
   SnapCaveatType,
   verifyRequestedSnapPermissions,
 } from '@metamask/snaps-utils';
-import type { PendingJsonRpcResponse, Json } from '@metamask/utils';
-import { assert, hasProperty, isObject } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import { assert, hasProperty, isObject } from '@metamask/type-utils';
+import type { PendingJsonRpcResponse } from '@metamask/utils';
 import { Mutex } from 'async-mutex';
 
 import { WALLET_SNAP_PERMISSION_KEY } from '../restricted/invokeSnap';

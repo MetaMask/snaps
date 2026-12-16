@@ -15,7 +15,8 @@ import {
   string,
   StructError,
 } from '@metamask/superstruct';
-import type { Json, PendingJsonRpcResponse } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import type { PendingJsonRpcResponse } from '@metamask/utils';
 import { JsonStruct } from '@metamask/utils';
 
 import type {

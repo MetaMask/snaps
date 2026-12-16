@@ -15,7 +15,7 @@ import type {
   RequestSnapsResult,
 } from '@metamask/snaps-sdk';
 import { HandlerType, SnapCaveatType } from '@metamask/snaps-utils';
-import type { Json, NonEmptyArray } from '@metamask/utils';
+import type { Json, NonEmptyArray } from '@metamask/type-utils';
 
 import type { SnapControllerHandleRequestAction } from '../types';
 

@@ -1,4 +1,5 @@
-import type { CaipChainId, Json, JsonRpcRequest } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import type { CaipChainId, JsonRpcRequest } from '@metamask/utils';
 
 /**
  * The request parameters for the `wallet_invokeMethod` method.

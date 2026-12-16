@@ -8,9 +8,8 @@ import {
   refine,
   string,
 } from '@metamask/superstruct';
+import { hasProperty, isObject } from '@metamask/type-utils';
 import {
-  hasProperty,
-  isObject,
   JsonRpcIdStruct,
   JsonRpcParamsStruct,
   JsonRpcVersionStruct,

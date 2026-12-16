@@ -1,4 +1,4 @@
-import { bytesToBase64 } from '@metamask/utils';
+import { bytesToBase64 } from '@metamask/byte-utils';
 
 import { getBytes } from './bytes';
 import type { VirtualFile } from './virtual-file';

@@ -1,6 +1,10 @@
+import {
+  assertIsHexString,
+  bytesToHex,
+  hexToBytes,
+} from '@metamask/byte-utils';
 import type { SLIP10Node } from '@metamask/key-tree';
 import { secp256k1, createBip39KeyFromSeed } from '@metamask/key-tree';
-import { assertIsHexString, bytesToHex, hexToBytes } from '@metamask/utils';
 import { Mutex } from 'async-mutex';
 
 const mutex = new Mutex();

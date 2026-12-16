@@ -1,4 +1,5 @@
-import type { CaipChainId, NonEmptyArray } from '@metamask/utils';
+import type { NonEmptyArray } from '@metamask/type-utils';
+import type { CaipChainId } from '@metamask/utils';
 
 type BaseOnNameLookupArgs = {
   chainId: CaipChainId;

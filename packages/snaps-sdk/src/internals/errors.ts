@@ -1,5 +1,6 @@
-import type { Json } from '@metamask/utils';
-import { hasProperty, isObject, isValidJson } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import { hasProperty, isObject } from '@metamask/type-utils';
+import { isValidJson } from '@metamask/utils';
 
 export const SNAP_ERROR_CODE = -31002;
 export const SNAP_ERROR_MESSAGE = 'Snap Error';

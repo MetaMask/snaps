@@ -1,13 +1,10 @@
+import type { Hex } from '@metamask/byte-utils';
 import type {
   JsonRpcEngineEndCallback,
   JsonRpcEngineNextCallback,
 } from '@metamask/json-rpc-engine';
-import {
-  assert,
-  type Hex,
-  type JsonRpcRequest,
-  type PendingJsonRpcResponse,
-} from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
+import type { JsonRpcRequest, PendingJsonRpcResponse } from '@metamask/utils';
 
 export type SwitchEthereumChainHooks = {
   setCurrentChain: (chain: Hex) => null;

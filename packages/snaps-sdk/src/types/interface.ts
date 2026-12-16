@@ -6,12 +6,8 @@ import {
   string,
   union,
 } from '@metamask/superstruct';
-import {
-  CaipAccountIdStruct,
-  JsonStruct,
-  hasProperty,
-  isObject,
-} from '@metamask/utils';
+import { hasProperty, isObject } from '@metamask/type-utils';
+import { CaipAccountIdStruct, JsonStruct } from '@metamask/utils';
 
 import {
   AssetSelectorStateStruct,

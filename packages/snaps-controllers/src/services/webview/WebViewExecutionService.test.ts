@@ -2,8 +2,10 @@ import {
   DEFAULT_SNAP_BUNDLE,
   MOCK_SNAP_ID,
 } from '@metamask/snaps-utils/test-utils';
-import type { Json, JsonRpcRequest } from '@metamask/utils';
-import { isJsonRpcRequest, isPlainObject } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import { isPlainObject } from '@metamask/type-utils';
+import type { JsonRpcRequest } from '@metamask/utils';
+import { isJsonRpcRequest } from '@metamask/utils';
 
 import { WebViewExecutionService } from './WebViewExecutionService';
 import type { WebViewInterface } from './WebViewMessageStream';

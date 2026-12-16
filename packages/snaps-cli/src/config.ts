@@ -19,7 +19,7 @@ import {
   unknown,
 } from '@metamask/superstruct';
 import type { Infer } from '@metamask/superstruct';
-import { hasProperty } from '@metamask/utils';
+import { hasProperty } from '@metamask/type-utils';
 import { transform } from '@swc/core';
 import { dim } from 'chalk';
 import { readFile } from 'fs/promises';

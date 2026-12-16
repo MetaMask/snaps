@@ -49,7 +49,8 @@ import {
   InMemoryStorageAdapter,
   StorageService,
 } from '@metamask/storage-service';
-import type { Json, SemVerVersion } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import type { SemVerVersion } from '@metamask/utils';
 
 import { MOCK_CRONJOB_PERMISSION } from './cronjob';
 import { getNodeEES, getNodeEESMessenger } from './execution-environment';

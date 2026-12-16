@@ -1,7 +1,7 @@
 import type { OnTransactionHandler } from '@metamask/snaps-sdk';
 import { SeverityLevel } from '@metamask/snaps-sdk';
 import { Address, Box, Row, Text } from '@metamask/snaps-sdk/jsx';
-import { hasProperty } from '@metamask/utils';
+import { hasProperty } from '@metamask/type-utils';
 
 import { decodeData } from './utils';
 

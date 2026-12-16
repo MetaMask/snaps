@@ -1,4 +1,4 @@
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 import { basename } from 'path';
 import type { Watching } from 'webpack';
 

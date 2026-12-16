@@ -7,9 +7,9 @@ import type {
 import type { JSXElement } from '@metamask/snaps-sdk/jsx';
 import type { InferMatching } from '@metamask/snaps-utils';
 import type { Infer } from '@metamask/superstruct';
+import type { Json } from '@metamask/type-utils';
 import type {
   CaipChainId,
-  Json,
   JsonRpcId,
   JsonRpcParams,
   JsonRpcRequest,

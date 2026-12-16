@@ -1,4 +1,4 @@
-import { assertExhaustive } from '@metamask/utils';
+import { assertExhaustive } from '@metamask/type-utils';
 import deepEqual from 'fast-deep-equal';
 import { atom, createStore } from 'jotai';
 import { atomWithStorage } from 'jotai/utils';

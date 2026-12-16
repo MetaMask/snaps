@@ -1,7 +1,7 @@
 import { expect } from '@jest/globals';
 import { installSnap } from '@metamask/snaps-jest';
 import { Box, Copyable, Heading, Text } from '@metamask/snaps-sdk/jsx';
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 
 describe('onRpcRequest', () => {
   it('throws an error if the requested method does not exist', async () => {

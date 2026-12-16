@@ -1,6 +1,6 @@
+import { stringToBytes } from '@metamask/byte-utils';
 import { JsonRpcEngine } from '@metamask/json-rpc-engine';
 import type { JsonRpcRequest } from '@metamask/utils';
-import { stringToBytes } from '@metamask/utils';
 import { FetchRequest } from 'ethers';
 
 import { createProviderMiddleware } from './provider';

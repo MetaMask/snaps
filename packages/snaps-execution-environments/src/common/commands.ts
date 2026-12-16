@@ -3,8 +3,8 @@ import type { OriginMetadata } from '@metamask/snaps-sdk';
 import { HandlerType } from '@metamask/snaps-utils';
 import type { Struct } from '@metamask/superstruct';
 import { validate } from '@metamask/superstruct';
-import type { Json } from '@metamask/utils';
-import { assertExhaustive } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import { assertExhaustive } from '@metamask/type-utils';
 
 import type { InvokeSnapArgs } from './BaseSnapExecutor';
 import type {

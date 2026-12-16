@@ -1,4 +1,4 @@
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 
 /**
  * Get the Snaps environment. This asserts that the environment has been

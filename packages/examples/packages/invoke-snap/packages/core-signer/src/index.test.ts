@@ -1,7 +1,8 @@
 import { expect } from '@jest/globals';
+import { bytesToHex } from '@metamask/byte-utils';
 import { installSnap } from '@metamask/snaps-jest';
-import type { Json } from '@metamask/utils';
-import { assert, bytesToHex, hasProperty } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import { assert, hasProperty } from '@metamask/type-utils';
 import { sha256 } from '@noble/hashes/sha256';
 
 describe('onRpcRequest', () => {

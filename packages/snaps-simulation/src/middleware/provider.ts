@@ -1,8 +1,11 @@
+import { hexToBigInt } from '@metamask/byte-utils';
 import type { JsonRpcMiddleware } from '@metamask/json-rpc-engine';
 import { createAsyncMiddleware } from '@metamask/json-rpc-engine';
 import { rpcErrors, serializeCause } from '@metamask/rpc-errors';
-import type { Json, JsonRpcParams } from '@metamask/utils';
-import { hasProperty, hexToBigInt, parseCaipChainId } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import { hasProperty } from '@metamask/type-utils';
+import type { JsonRpcParams } from '@metamask/utils';
+import { parseCaipChainId } from '@metamask/utils';
 import { InfuraProvider } from 'ethers';
 
 import type { ScopedJsonRpcRequest } from './multichain';

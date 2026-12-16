@@ -1,4 +1,5 @@
-import { assert, bytesToBase64 } from '@metamask/utils';
+import { bytesToBase64 } from '@metamask/byte-utils';
+import { assert } from '@metamask/type-utils';
 import { dirname, resolve } from 'path';
 import type { LoaderDefinitionFunction } from 'webpack';
 

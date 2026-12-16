@@ -1,7 +1,8 @@
 // eslint-disable-next-line import-x/no-unassigned-import
 import 'ses';
 import { SNAP_STREAM_NAMES, HandlerType } from '@metamask/snaps-utils';
-import type { Json, JsonRpcSuccess } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import type { JsonRpcSuccess } from '@metamask/utils';
 import { EventEmitter } from 'stream';
 import { parentPort } from 'worker_threads';
 

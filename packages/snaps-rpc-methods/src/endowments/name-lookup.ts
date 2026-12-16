@@ -14,14 +14,14 @@ import {
   LookupMatchersStruct,
   SnapCaveatType,
 } from '@metamask/snaps-utils';
-import type { Json, NonEmptyArray } from '@metamask/utils';
+import type { Json, NonEmptyArray } from '@metamask/type-utils';
 import {
   assert,
-  assertStruct,
   hasProperty,
   isObject,
   isPlainObject,
-} from '@metamask/utils';
+} from '@metamask/type-utils';
+import { assertStruct } from '@metamask/utils';
 
 import { createGenericPermissionValidator } from './caveats';
 import { SnapEndowments } from './enum';

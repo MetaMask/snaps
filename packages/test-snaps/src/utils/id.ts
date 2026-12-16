@@ -1,4 +1,4 @@
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 
 /**
  * Get the actual snap ID to use, for a given NPM snap ID and port.

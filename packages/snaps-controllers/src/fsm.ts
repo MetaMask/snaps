@@ -1,4 +1,4 @@
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 import type { EventObject, StateMachine, Typestate } from '@xstate/fsm';
 import { InterpreterStatus } from '@xstate/fsm';
 

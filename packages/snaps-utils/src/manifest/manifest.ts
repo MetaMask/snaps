@@ -1,6 +1,6 @@
 import { getErrorMessage } from '@metamask/snaps-sdk';
-import type { Json } from '@metamask/utils';
-import { assert, isObject } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import { assert, isObject } from '@metamask/type-utils';
 import deepmerge from 'deepmerge';
 import { promises as fs } from 'fs';
 import pathUtils, { dirname } from 'path';

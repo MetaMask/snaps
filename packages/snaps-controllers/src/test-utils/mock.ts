@@ -1,4 +1,4 @@
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 
 /**
  * Get an existing function as mocked Jest function. This assumes that the

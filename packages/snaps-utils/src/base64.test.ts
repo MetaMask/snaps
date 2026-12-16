@@ -1,4 +1,4 @@
-import { bytesToBase64, stringToBytes } from '@metamask/utils';
+import { bytesToBase64, stringToBytes } from '@metamask/byte-utils';
 import type { File } from 'buffer';
 
 import { decodeBase64, encodeBase64 } from './base64';

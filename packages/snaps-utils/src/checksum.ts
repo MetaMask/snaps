@@ -1,5 +1,6 @@
+import { concatBytes } from '@metamask/byte-utils';
 import { sha256 } from '@metamask/cryptography/sha';
-import { assert, concatBytes } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 
 import { getBytes } from './bytes';
 import type { VirtualFile } from './virtual-file';

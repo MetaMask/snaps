@@ -15,8 +15,8 @@ import {
   StructError,
   create,
 } from '@metamask/superstruct';
-import type { NonEmptyArray } from '@metamask/utils';
-import { assert, isObject } from '@metamask/utils';
+import type { NonEmptyArray } from '@metamask/type-utils';
+import { assert, isObject } from '@metamask/type-utils';
 import { bold, green, red } from 'chalk';
 
 import { indent } from './strings';

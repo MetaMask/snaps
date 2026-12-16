@@ -11,8 +11,9 @@ import { rpcErrors } from '@metamask/rpc-errors';
 import type { MessengerActionsStruct } from '@metamask/snaps-utils';
 import { MessengerScopesStruct, SnapCaveatType } from '@metamask/snaps-utils';
 import type { Infer } from '@metamask/superstruct';
-import type { Json, NonEmptyArray } from '@metamask/utils';
-import { assertStruct, hasProperty, isObject } from '@metamask/utils';
+import type { Json, NonEmptyArray } from '@metamask/type-utils';
+import { hasProperty, isObject } from '@metamask/type-utils';
+import { assertStruct } from '@metamask/utils';
 
 import { createGenericPermissionValidator } from './caveats';
 import { SnapEndowments } from './enum';

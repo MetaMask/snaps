@@ -11,7 +11,7 @@ import {
   isEqual,
 } from '@metamask/snaps-utils';
 import { array, size, type } from '@metamask/superstruct';
-import type { Json } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
 import { assertStruct } from '@metamask/utils';
 
 /**

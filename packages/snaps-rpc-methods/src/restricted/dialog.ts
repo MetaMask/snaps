@@ -21,8 +21,8 @@ import type {
 import type { InferMatching } from '@metamask/snaps-utils';
 import type { Infer } from '@metamask/superstruct';
 import { create, object, optional, size, string } from '@metamask/superstruct';
-import type { NonEmptyArray } from '@metamask/utils';
-import { hasProperty, isObject, isPlainObject } from '@metamask/utils';
+import type { NonEmptyArray } from '@metamask/type-utils';
+import { hasProperty, isObject, isPlainObject } from '@metamask/type-utils';
 
 import type {
   ApprovalControllerAddRequestAction,

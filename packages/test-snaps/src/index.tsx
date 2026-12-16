@@ -1,4 +1,4 @@
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 import { createRoot } from 'react-dom/client';
 
 import { App } from './App';

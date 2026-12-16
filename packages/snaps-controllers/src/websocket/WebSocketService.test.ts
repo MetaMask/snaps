@@ -1,10 +1,10 @@
+import { stringToBytes } from '@metamask/byte-utils';
 import { HandlerType, isEqual } from '@metamask/snaps-utils';
 import {
   getSnapObject,
   MOCK_ORIGIN,
   MOCK_SNAP_ID,
 } from '@metamask/snaps-utils/test-utils';
-import { stringToBytes } from '@metamask/utils';
 
 import { WebSocketService } from './WebSocketService';
 import {

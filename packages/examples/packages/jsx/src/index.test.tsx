@@ -1,6 +1,6 @@
 import { describe, expect } from '@jest/globals';
 import { installSnap } from '@metamask/snaps-jest';
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 
 import { Counter } from './components';
 

@@ -1,5 +1,5 @@
+import { numberToHex } from '@metamask/byte-utils';
 import { logError } from '@metamask/snaps-utils';
-import { numberToHex } from '@metamask/utils';
 import type { FunctionComponent } from 'react';
 import { useState } from 'react';
 import { Button, ButtonGroup } from 'react-bootstrap';

@@ -18,7 +18,7 @@ import {
   SnapCaveatType,
 } from '@metamask/snaps-utils';
 import { boolean, object, optional, string } from '@metamask/superstruct';
-import type { NonEmptyArray } from '@metamask/utils';
+import type { NonEmptyArray } from '@metamask/type-utils';
 import { assertStruct } from '@metamask/utils';
 
 import type { KeyringControllerWithKeyringV2UnsafeAction } from '../types';
