@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Use `@metamask/type-utils` and `@metamask/byte-utils` instead of `@metamask/utils` for moved helpers ([#4238](https://github.com/MetaMask/snaps/pull/4238))
 
+### Fixed
+
+- Move `@metamask/json-rpc-engine` from `devDependencies` to `dependencies` ([#4198](https://github.com/MetaMask/snaps/pull/4198))
+
 ## [20.0.1]
 
 ### Changed
