@@ -11,7 +11,8 @@ import type {
   Snap,
 } from '@metamask/snaps-simulation';
 import { logInfo } from '@metamask/snaps-utils';
-import { assert, createModuleLogger } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
+import { createModuleLogger } from '@metamask/utils';
 import type {
   CaipAccountId,
   CaipAssetType,

@@ -1,4 +1,4 @@
-import type { Json } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
 
 /**
  * The request parameters for the `snap_messengerCall` method. This method is used

@@ -1,4 +1,4 @@
-import type { Hex } from '@metamask/utils';
+import type { Hex } from '@metamask/byte-utils';
 
 /**
  * An object containing the parameters for the `snap_getEntropy` method.

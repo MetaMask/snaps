@@ -28,12 +28,12 @@ export {
 
 // Re-exported from `@metamask/utils` for convenience.
 export type {
-  Json,
   JsonRpcError,
   JsonRpcRequest,
   JsonRpcParams,
 } from '@metamask/utils';
-export { assert } from '@metamask/utils';
+export type { Json } from '@metamask/type-utils';
+export { assert } from '@metamask/type-utils';
 
 export * from './errors';
 export * from './error-wrappers';

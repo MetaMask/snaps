@@ -9,7 +9,7 @@ import {
   useTemporaryFile,
 } from '@metamask/snaps-utils/node';
 import type { PostProcessOptions, SourceMap } from '@metamask/snaps-utils/node';
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 import { blue, dim } from 'chalk';
 import pathUtils from 'path';
 import { promisify } from 'util';

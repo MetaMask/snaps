@@ -23,8 +23,10 @@ import {
   snapOwnsAccount,
   validateJsxElements,
 } from '@metamask/snaps-utils';
-import type { CaipAccountId, CaipChainId, Json } from '@metamask/utils';
-import { assert, hasProperty, parseCaipAccountId } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import { assert, hasProperty } from '@metamask/type-utils';
+import type { CaipAccountId, CaipChainId } from '@metamask/utils';
+import { parseCaipAccountId } from '@metamask/utils';
 import { castDraft } from 'immer';
 import { nanoid } from 'nanoid';
 

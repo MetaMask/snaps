@@ -1,6 +1,8 @@
+import type { Hex } from '@metamask/byte-utils';
 import type { JsonRpcMiddleware } from '@metamask/json-rpc-engine';
 import { logError } from '@metamask/snaps-utils';
-import type { Hex, Json, JsonRpcParams } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import type { JsonRpcParams } from '@metamask/utils';
 
 import { getAccountsHandler } from './accounts';
 import { getChainIdHandler } from './chain-id';

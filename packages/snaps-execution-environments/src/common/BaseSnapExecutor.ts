@@ -20,16 +20,15 @@ import {
   logInfo,
 } from '@metamask/snaps-utils';
 import { is } from '@metamask/superstruct';
+import type { Json } from '@metamask/type-utils';
+import { assert, hasProperty } from '@metamask/type-utils';
 import type {
   JsonRpcNotification,
   JsonRpcId,
   JsonRpcRequest,
-  Json,
 } from '@metamask/utils';
 import {
-  assert,
   isJsonRpcRequest,
-  hasProperty,
   getSafeJson,
   JsonRpcIdStruct,
   createDeferredPromise,

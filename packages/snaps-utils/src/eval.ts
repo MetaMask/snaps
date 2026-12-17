@@ -1,4 +1,4 @@
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 import { fork } from 'child_process';
 import { join } from 'path';
 

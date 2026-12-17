@@ -4,7 +4,7 @@ import {
   DEFAULT_SNAP_ICON,
   getSnapManifest,
 } from '@metamask/snaps-utils/test-utils';
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 import fetchMock from 'jest-fetch-mock';
 
 import { HttpLocation } from './http';

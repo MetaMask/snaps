@@ -6,11 +6,8 @@ import {
 import type { Caveat } from '@metamask/permission-controller';
 import { providerErrors, rpcErrors } from '@metamask/rpc-errors';
 import { is, object, pick } from '@metamask/superstruct';
-import {
-  CaipChainIdStruct,
-  JsonRpcRequestStruct,
-  type Json,
-} from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import { CaipChainIdStruct, JsonRpcRequestStruct } from '@metamask/utils';
 
 import type { ScopedJsonRpcRequest } from './utils';
 import { getSessionScopes } from './utils';

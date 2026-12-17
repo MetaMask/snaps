@@ -1,5 +1,5 @@
 import { logError } from '@metamask/snaps-utils';
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 import type { FunctionComponent } from 'react';
 import { Button, ButtonGroup } from 'react-bootstrap';
 

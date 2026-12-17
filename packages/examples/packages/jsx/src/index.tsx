@@ -4,7 +4,7 @@ import type {
   OnUserInputHandler,
 } from '@metamask/snaps-sdk';
 import { UserInputEventType, DialogType } from '@metamask/snaps-sdk';
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 
 import { Counter } from './components';
 import { getCurrent, increment } from './utils';

@@ -5,7 +5,7 @@ import type {
 } from '@metamask/permission-controller';
 import { PermissionType, SubjectType } from '@metamask/permission-controller';
 import { SnapCaveatType } from '@metamask/snaps-utils';
-import type { NonEmptyArray } from '@metamask/utils';
+import type { NonEmptyArray } from '@metamask/type-utils';
 
 import { createGenericPermissionValidator } from './caveats';
 import { SnapEndowments } from './enum';

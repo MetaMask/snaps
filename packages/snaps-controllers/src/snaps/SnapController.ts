@@ -118,9 +118,14 @@ import type {
   StorageServiceRemoveItemAction,
   StorageServiceClearAction,
 } from '@metamask/storage-service';
+import type { Json, NonEmptyArray } from '@metamask/type-utils';
+import {
+  isObject,
+  assert,
+  hasProperty,
+  isNonEmptyArray,
+} from '@metamask/type-utils';
 import type {
-  Json,
-  NonEmptyArray,
   SemVerRange,
   CaipAssetType,
   JsonRpcRequest,
@@ -128,16 +133,12 @@ import type {
   CaipAssetTypeOrId,
 } from '@metamask/utils';
 import {
-  isObject,
-  assert,
   assertIsJsonRpcRequest,
   assertStruct,
   Duration,
   gtRange,
   gtVersion,
-  hasProperty,
   inMilliseconds,
-  isNonEmptyArray,
   satisfiesVersionRange,
   timeSince,
   createDeferredPromise,

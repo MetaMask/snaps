@@ -1,10 +1,8 @@
-import type { CaipAccountId, Hex } from '@metamask/utils';
-import {
-  assert,
-  bytesToHex,
-  parseCaipAccountId,
-  stringToBytes,
-} from '@metamask/utils';
+import type { Hex } from '@metamask/byte-utils';
+import { bytesToHex, stringToBytes } from '@metamask/byte-utils';
+import { assert } from '@metamask/type-utils';
+import type { CaipAccountId } from '@metamask/utils';
+import { parseCaipAccountId } from '@metamask/utils';
 
 import { Module } from './base';
 

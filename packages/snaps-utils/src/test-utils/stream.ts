@@ -1,9 +1,9 @@
 import { BasePostMessageStream } from '@metamask/post-message-stream';
+import { isPlainObject } from '@metamask/type-utils';
 import {
   isJsonRpcNotification,
   isJsonRpcRequest,
   isJsonRpcResponse,
-  isPlainObject,
 } from '@metamask/utils';
 
 const noOp = () => undefined;

@@ -8,12 +8,8 @@ import {
 import type { HandlerType } from '@metamask/snaps-utils';
 import { unwrapError } from '@metamask/snaps-utils';
 import { is } from '@metamask/superstruct';
-import {
-  assert,
-  getSafeJson,
-  hasProperty,
-  isPlainObject,
-} from '@metamask/utils';
+import { assert, hasProperty, isPlainObject } from '@metamask/type-utils';
+import { getSafeJson } from '@metamask/utils';
 import { nanoid } from '@reduxjs/toolkit';
 
 import type { RootControllerMessenger } from './controllers';

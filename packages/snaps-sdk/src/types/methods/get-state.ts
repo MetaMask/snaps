@@ -1,4 +1,4 @@
-import type { Json } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
 
 /**
  * An object containing the parameters for the `snap_getState` method.

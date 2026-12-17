@@ -26,11 +26,8 @@ import {
   unwrapError,
   walkJsx,
 } from '@metamask/snaps-utils';
-import {
-  assertExhaustive,
-  hasProperty,
-  parseCaipAccountId,
-} from '@metamask/utils';
+import { assertExhaustive, hasProperty } from '@metamask/type-utils';
+import { parseCaipAccountId } from '@metamask/utils';
 import type { PayloadAction } from '@reduxjs/toolkit';
 import deepEqual from 'fast-deep-equal';
 import { type SagaIterator } from 'redux-saga';

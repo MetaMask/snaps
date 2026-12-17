@@ -1,4 +1,4 @@
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 
 import { assertIsSnapIcon } from '../../icon';
 import type { ValidatorMeta } from '../validator-types';

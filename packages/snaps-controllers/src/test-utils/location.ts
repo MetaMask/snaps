@@ -10,8 +10,9 @@ import {
   DEFAULT_SNAP_ICON,
   getSnapManifest,
 } from '@metamask/snaps-utils/test-utils';
+import { assert } from '@metamask/type-utils';
 import type { SemVerRange } from '@metamask/utils';
-import { assert, satisfiesVersionRange } from '@metamask/utils';
+import { satisfiesVersionRange } from '@metamask/utils';
 
 import type { SnapLocation } from '../snaps/location';
 

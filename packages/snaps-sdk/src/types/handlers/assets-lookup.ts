@@ -13,12 +13,8 @@ import {
   boolean,
   union,
 } from '@metamask/superstruct';
-import {
-  CaipAccountIdStruct,
-  CaipAssetTypeOrIdStruct,
-  assert,
-  isObject,
-} from '@metamask/utils';
+import { assert, isObject } from '@metamask/type-utils';
+import { CaipAccountIdStruct, CaipAssetTypeOrIdStruct } from '@metamask/utils';
 import type { CaipAssetTypeOrId } from '@metamask/utils';
 
 import { selectiveUnion } from '../../internals';

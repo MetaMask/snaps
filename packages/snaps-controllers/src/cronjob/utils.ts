@@ -1,5 +1,5 @@
 import type { CronjobSpecification } from '@metamask/snaps-utils';
-import { assert, hasProperty } from '@metamask/utils';
+import { assert, hasProperty } from '@metamask/type-utils';
 import { parseExpression } from 'cron-parser';
 import { DateTime, Duration } from 'luxon';
 

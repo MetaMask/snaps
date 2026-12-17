@@ -17,7 +17,7 @@ import {
   array,
   record,
 } from '@metamask/superstruct';
-import type { Json, NonEmptyArray } from '@metamask/utils';
+import type { Json, NonEmptyArray } from '@metamask/type-utils';
 import { JsonStruct } from '@metamask/utils';
 
 const SnapMessageStruct = union([

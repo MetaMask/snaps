@@ -23,8 +23,8 @@ import {
   serialiseJsx,
 } from '@metamask/snaps-utils';
 import { is } from '@metamask/superstruct';
-import type { Json } from '@metamask/utils';
-import { hasProperty } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import { hasProperty } from '@metamask/type-utils';
 import type { MatcherHintOptions } from 'jest-matcher-utils';
 import {
   EXPECTED_COLOR,

@@ -1,6 +1,6 @@
 /* eslint-disable no-bitwise, no-console */
 
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 import { mkdir, writeFile } from 'fs/promises';
 import { dirname, resolve } from 'path';
 import type { BuiltInParserName } from 'prettier';

@@ -7,7 +7,7 @@ import type {
   MessengerActions,
   NamespacedName,
 } from '@metamask/messenger';
-import type { Json } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
 
 /**
  * A constraint type matching any messenger. Used to constrain the generic

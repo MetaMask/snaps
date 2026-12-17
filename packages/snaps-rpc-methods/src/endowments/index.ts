@@ -1,6 +1,6 @@
 import type { PermissionConstraint } from '@metamask/permission-controller';
 import { HandlerType } from '@metamask/snaps-utils';
-import type { Json } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
 
 import { assetsEndowmentBuilder, getAssetsCaveatMapper } from './assets';
 import {

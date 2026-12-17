@@ -12,8 +12,8 @@ import {
   SnapCaveatType,
   isCronjobSpecificationArray,
 } from '@metamask/snaps-utils';
-import type { Json, NonEmptyArray } from '@metamask/utils';
-import { hasProperty, isObject, isPlainObject } from '@metamask/utils';
+import type { Json, NonEmptyArray } from '@metamask/type-utils';
+import { hasProperty, isObject, isPlainObject } from '@metamask/type-utils';
 
 import { createGenericPermissionValidator } from './caveats';
 import { SnapEndowments } from './enum';

@@ -47,6 +47,7 @@
     "@emotion/react": "^11.14.0",
     "@metamask/auto-changelog": "^7.0.1",
     "@metamask/providers": "^22.1.1",
+    "@metamask/type-utils": "^0.1.0",
     "@metamask/utils": "^12.1.0",
     "@monaco-editor/react": "^4.7.0",
     "@tanstack/react-query": "^5.71.5",

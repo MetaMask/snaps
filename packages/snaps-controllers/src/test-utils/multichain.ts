@@ -2,7 +2,8 @@ import type { PermissionConstraint } from '@metamask/permission-controller';
 import { SnapEndowments } from '@metamask/snaps-rpc-methods';
 import { SnapCaveatType } from '@metamask/snaps-utils';
 import { MOCK_SNAP_ID } from '@metamask/snaps-utils/test-utils';
-import type { CaipAccountId, CaipChainId, Json } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import type { CaipAccountId, CaipChainId } from '@metamask/utils';
 
 import type { WithSnapKeyringFunction } from '../multichain/MultichainRoutingService';
 

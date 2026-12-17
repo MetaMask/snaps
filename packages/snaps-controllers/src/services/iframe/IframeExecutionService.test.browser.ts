@@ -5,7 +5,7 @@ import {
   MOCK_SNAP_ID,
   spy,
 } from '@metamask/snaps-utils/test-utils';
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 import { describe, it, expect } from 'vitest';
 
 import { IframeExecutionService } from './IframeExecutionService';

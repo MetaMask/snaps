@@ -1,7 +1,7 @@
 import { DialogType } from '@metamask/snaps-sdk';
 import type { FooterElement } from '@metamask/snaps-sdk/jsx';
 import { getJsxChildren } from '@metamask/snaps-utils';
-import { assert, hasProperty } from '@metamask/utils';
+import { assert, hasProperty } from '@metamask/type-utils';
 
 import { getElementByType } from './interface';
 import type {

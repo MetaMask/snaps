@@ -1,5 +1,5 @@
 import { type SnapId } from '@metamask/snaps-sdk';
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 
 import { assertIsValidSnapId, stripSnapPrefix } from './snaps';
 

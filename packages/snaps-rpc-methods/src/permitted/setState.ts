@@ -19,8 +19,10 @@ import {
   optional,
   StructError,
 } from '@metamask/superstruct';
-import type { PendingJsonRpcResponse, Json } from '@metamask/utils';
-import { hasProperty, isObject, assert, JsonStruct } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import { hasProperty, isObject, assert } from '@metamask/type-utils';
+import type { PendingJsonRpcResponse } from '@metamask/utils';
+import { JsonStruct } from '@metamask/utils';
 import { Mutex } from 'async-mutex';
 
 import {

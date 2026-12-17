@@ -8,10 +8,8 @@ import {
   refine,
   string,
 } from '@metamask/superstruct';
-import type {
-  AssertionErrorConstructor,
-  JsonRpcSuccess,
-} from '@metamask/utils';
+import type { AssertionErrorConstructor } from '@metamask/type-utils';
+import type { JsonRpcSuccess } from '@metamask/utils';
 import {
   assertStruct,
   isJsonRpcFailure,

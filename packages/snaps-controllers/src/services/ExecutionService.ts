@@ -6,15 +6,12 @@ import type ObjectMultiplex from '@metamask/object-multiplex';
 import type { BasePostMessageStream } from '@metamask/post-message-stream';
 import type { SnapRpcHookArgs } from '@metamask/snaps-utils';
 import { SNAP_STREAM_NAMES, logError, logWarning } from '@metamask/snaps-utils';
-import type {
-  Json,
-  JsonRpcNotification,
-  JsonRpcRequest,
-} from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import { hasProperty } from '@metamask/type-utils';
+import type { JsonRpcNotification, JsonRpcRequest } from '@metamask/utils';
 import {
   Duration,
   assertIsJsonRpcRequest,
-  hasProperty,
   inMilliseconds,
 } from '@metamask/utils';
 import { nanoid } from 'nanoid';

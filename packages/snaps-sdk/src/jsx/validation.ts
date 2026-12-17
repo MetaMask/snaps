@@ -21,12 +21,11 @@ import {
   assign,
   union,
 } from '@metamask/superstruct';
+import { hasProperty, isPlainObject } from '@metamask/type-utils';
 import {
   CaipAccountIdStruct,
   CaipChainIdStruct,
-  hasProperty,
   HexChecksumAddressStruct,
-  isPlainObject,
   JsonStruct,
 } from '@metamask/utils';
 

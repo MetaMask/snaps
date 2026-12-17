@@ -35,7 +35,7 @@ import {
   assertExhaustive,
   hasProperty,
   isPlainObject,
-} from '@metamask/utils';
+} from '@metamask/type-utils';
 import { decodeHTML } from 'entities';
 import { lexer, walkTokens } from 'marked';
 import type { Token, Tokens } from 'marked';

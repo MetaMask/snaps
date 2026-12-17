@@ -1,7 +1,7 @@
+import type { Json } from '@metamask/type-utils';
 import type {
   CaipAccountId,
   CaipChainId,
-  Json,
   JsonRpcRequest,
 } from '@metamask/utils';
 

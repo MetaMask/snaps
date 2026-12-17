@@ -1,4 +1,4 @@
-import { remove0x } from '@metamask/utils';
+import { remove0x } from '@metamask/byte-utils';
 
 /**
  * The function signatures for the different types of transactions. This is used

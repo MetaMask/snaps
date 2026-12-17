@@ -1,4 +1,4 @@
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 
 /**
  * Normalizes relative paths by optionally removing `./` prefix.

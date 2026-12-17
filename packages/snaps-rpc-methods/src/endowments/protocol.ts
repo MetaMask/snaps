@@ -11,13 +11,9 @@ import { PermissionType, SubjectType } from '@metamask/permission-controller';
 import { rpcErrors } from '@metamask/rpc-errors';
 import { ProtocolScopesStruct, SnapCaveatType } from '@metamask/snaps-utils';
 import type { Infer } from '@metamask/superstruct';
-import type { Json, NonEmptyArray } from '@metamask/utils';
-import {
-  assertStruct,
-  hasProperty,
-  isObject,
-  isPlainObject,
-} from '@metamask/utils';
+import type { Json, NonEmptyArray } from '@metamask/type-utils';
+import { hasProperty, isObject, isPlainObject } from '@metamask/type-utils';
+import { assertStruct } from '@metamask/utils';
 
 import { createGenericPermissionValidator } from './caveats';
 import { SnapEndowments } from './enum';

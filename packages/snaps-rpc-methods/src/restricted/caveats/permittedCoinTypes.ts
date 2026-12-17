@@ -6,8 +6,8 @@ import type {
 import { providerErrors, rpcErrors } from '@metamask/rpc-errors';
 import type { GetBip44EntropyParams } from '@metamask/snaps-sdk';
 import { FORBIDDEN_COIN_TYPES, SnapCaveatType } from '@metamask/snaps-utils';
-import type { Json } from '@metamask/utils';
-import { hasProperty, isPlainObject } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import { hasProperty, isPlainObject } from '@metamask/type-utils';
 
 /**
  * Map a raw value from the `initialPermissions` to a caveat specification.

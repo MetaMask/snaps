@@ -1,4 +1,4 @@
-import type { Json } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
 
 import { Tag, useInvokeQuery } from '../../../../api';
 import { getSnapId, useInstalled } from '../../../../utils';

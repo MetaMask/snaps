@@ -1,3 +1,4 @@
+import type { Hex } from '@metamask/byte-utils';
 import { createEngineStream } from '@metamask/json-rpc-middleware-stream';
 import { mnemonicToSeed } from '@metamask/key-tree';
 import type {
@@ -29,8 +30,9 @@ import type {
 } from '@metamask/snaps-sdk';
 import type { Snap, VirtualFile } from '@metamask/snaps-utils';
 import { logError } from '@metamask/snaps-utils';
-import { assertExhaustive, hasProperty } from '@metamask/utils';
-import type { CaipAssetType, Hex, Json } from '@metamask/utils';
+import { assertExhaustive, hasProperty } from '@metamask/type-utils';
+import type { Json } from '@metamask/type-utils';
+import type { CaipAssetType } from '@metamask/utils';
 import type { Duplex } from 'readable-stream';
 import { pipeline } from 'readable-stream';
 import type { SagaIterator } from 'redux-saga';

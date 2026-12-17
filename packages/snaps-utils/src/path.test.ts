@@ -1,4 +1,4 @@
-import { AssertionError } from '@metamask/utils';
+import { AssertionError } from '@metamask/type-utils';
 
 import { normalizeRelative } from './path';
 

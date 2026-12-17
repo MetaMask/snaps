@@ -1,5 +1,5 @@
+import { stringToBytes } from '@metamask/byte-utils';
 import { VirtualFile } from '@metamask/snaps-utils';
-import { stringToBytes } from '@metamask/utils';
 import { resolve } from 'path';
 
 import {

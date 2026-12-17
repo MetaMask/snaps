@@ -92,11 +92,13 @@
     "test:watch": "jest --watch"
   },
   "dependencies": {
+    "@metamask/byte-utils": "^0.1.0",
     "@metamask/key-tree": "^11.0.0",
     "@metamask/messenger": "^3.0.0",
     "@metamask/providers": "^22.1.1",
     "@metamask/rpc-errors": "^7.0.3",
     "@metamask/superstruct": "^3.4.1",
+    "@metamask/type-utils": "^0.1.0",
     "@metamask/utils": "^12.1.0",
     "luxon": "^3.5.0"
   },

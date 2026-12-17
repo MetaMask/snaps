@@ -5,7 +5,7 @@ import {
   MOCK_LOCAL_SNAP_ID,
   MOCK_SNAP_ID,
 } from '@metamask/snaps-utils/test-utils';
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 
 import {
   LoopbackLocation,

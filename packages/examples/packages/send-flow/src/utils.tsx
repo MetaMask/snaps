@@ -1,6 +1,6 @@
-import type { Hex } from '@metamask/utils';
+import type { Hex } from '@metamask/byte-utils';
+import { isStrictHexString } from '@metamask/byte-utils';
 import {
-  isStrictHexString,
   isCaipAccountId,
   parseCaipAccountId,
   isValidHexAddress,

@@ -18,8 +18,9 @@ import {
   optional,
   StructError,
 } from '@metamask/superstruct';
-import type { PendingJsonRpcResponse, Json } from '@metamask/utils';
-import { hasProperty, isObject } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import { hasProperty, isObject } from '@metamask/type-utils';
+import type { PendingJsonRpcResponse } from '@metamask/utils';
 
 import { manageStateBuilder } from '../restricted/manageState';
 import type {

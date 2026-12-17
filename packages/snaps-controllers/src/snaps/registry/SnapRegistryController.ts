@@ -3,6 +3,7 @@ import type {
   ControllerStateChangeEvent,
 } from '@metamask/base-controller';
 import { BaseController } from '@metamask/base-controller';
+import type { Hex } from '@metamask/byte-utils';
 import type { Messenger } from '@metamask/messenger';
 import type {
   SnapsRegistryDatabase,
@@ -11,9 +12,9 @@ import type {
 import { verify } from '@metamask/snaps-registry';
 import { getTargetVersion } from '@metamask/snaps-utils';
 import type { Infer } from '@metamask/superstruct';
-import type { Hex, SemVerRange, SemVerVersion } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
+import type { SemVerRange, SemVerVersion } from '@metamask/utils';
 import {
-  assert,
   assertIsSemVerRange,
   Duration,
   inMilliseconds,

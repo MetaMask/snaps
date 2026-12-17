@@ -1,6 +1,6 @@
 import type { SnapManifest } from '@metamask/snaps-utils';
 import { loadManifest } from '@metamask/snaps-utils/node';
-import { assert, hasProperty, isObject } from '@metamask/utils';
+import { assert, hasProperty, isObject } from '@metamask/type-utils';
 import { bold, dim, red, yellow } from 'chalk';
 import { isBuiltin } from 'module';
 import type { Ora } from 'ora';

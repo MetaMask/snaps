@@ -1,4 +1,4 @@
-import type { Json } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
 import { promises as fs } from 'fs';
 import { mkdtemp } from 'fs/promises';
 import os from 'os';

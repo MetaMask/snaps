@@ -9,9 +9,9 @@ import {
   MockControllerMessenger,
   getSnapObject,
 } from '@metamask/snaps-utils/test-utils';
+import type { Json } from '@metamask/type-utils';
 import {
   createDeferredPromise,
-  type Json,
   type PendingJsonRpcResponse,
 } from '@metamask/utils';
 

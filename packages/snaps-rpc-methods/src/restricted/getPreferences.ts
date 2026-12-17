@@ -6,7 +6,7 @@ import type {
 } from '@metamask/permission-controller';
 import { PermissionType, SubjectType } from '@metamask/permission-controller';
 import type { GetPreferencesResult } from '@metamask/snaps-sdk';
-import type { NonEmptyArray } from '@metamask/utils';
+import type { NonEmptyArray } from '@metamask/type-utils';
 
 import type { MethodHooksObject } from '../utils';
 

@@ -5,7 +5,8 @@ import {
 import type { Messenger } from '@metamask/messenger';
 import { rpcErrors } from '@metamask/rpc-errors';
 import { logError } from '@metamask/snaps-utils';
-import type { Json, JsonRpcParams } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import type { JsonRpcParams } from '@metamask/utils';
 
 import type { PermittedRpcMethodActions, PermittedRpcMethodHooks } from '.';
 import { cancelBackgroundEventHandler } from './cancelBackgroundEvent';

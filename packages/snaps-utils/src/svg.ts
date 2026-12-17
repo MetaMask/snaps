@@ -1,4 +1,4 @@
-import { assert, hasProperty, isObject } from '@metamask/utils';
+import { assert, hasProperty, isObject } from '@metamask/type-utils';
 import { XMLParser } from 'fast-xml-parser';
 
 /**
