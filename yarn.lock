@@ -4652,10 +4652,10 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@metamask/slip44@npm:^4.5.0":
-  version: 4.5.0
-  resolution: "@metamask/slip44@npm:4.5.0"
-  checksum: 10/8450d4f5afa98e8f57c67a39f12aa413888c423505f22c05a3dc181be223f7742db017f54a99852acc3826abe74b22bf7247bccd78b810e509321c075e67516f
+"@metamask/slip44@npm:^4.6.0":
+  version: 4.6.0
+  resolution: "@metamask/slip44@npm:4.6.0"
+  checksum: 10/f75f282b4f8eac66ddb4809a54e65df877a38e5b8a7964a0465e502710a4556a46547a633b0c69b863bd07197d9ef72a4ed71b2e07d39e577e52275ca0bdc710
   languageName: node
   linkType: hard
 
@@ -5166,7 +5166,7 @@ __metadata:
     "@metamask/permission-controller": "npm:^16.0.0"
     "@metamask/post-message-stream": "npm:^10.0.1"
     "@metamask/rpc-errors": "npm:^7.0.3"
-    "@metamask/slip44": "npm:^4.5.0"
+    "@metamask/slip44": "npm:^4.6.0"
     "@metamask/snaps-registry": "npm:^4.0.0"
     "@metamask/snaps-sdk": "workspace:^"
     "@metamask/superstruct": "npm:^3.4.1"
