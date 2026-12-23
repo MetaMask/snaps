@@ -2,12 +2,10 @@ import {
   DEFAULT_SNAP_BUNDLE,
   MOCK_SNAP_ID,
 } from '@metamask/snaps-utils/test-utils';
-import type { Json, JsonRpcRequest } from '@metamask/utils';
-import {
-  createDeferredPromise,
-  isJsonRpcRequest,
-  isPlainObject,
-} from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import { isPlainObject } from '@metamask/type-utils';
+import type { JsonRpcRequest } from '@metamask/utils';
+import { createDeferredPromise, isJsonRpcRequest } from '@metamask/utils';
 
 import { OffscreenExecutionService } from './OffscreenExecutionService';
 import { createService } from '../../test-utils';
@@ -49,7 +47,7 @@ function getResponse(
 describe('OffscreenExecutionService', () => {
   beforeEach(() => {
     const addListener = jest.fn();
-    const sendMessage = jest.fn().mockImplementation((message) => {
+    const sendMessage = jest.fn().mockImplementation(async (message) => {
       // Propagate message to all listeners.
       addListener.mock.calls.forEach(([listener]) => {
         setTimeout(() => listener(message));

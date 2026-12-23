@@ -12,8 +12,9 @@ import {
   getJsonSizeUnsafe,
   STATE_ENCRYPTION_MAGIC_VALUE,
 } from '@metamask/snaps-utils';
-import type { NonEmptyArray } from '@metamask/utils';
-import { isObject, isValidJson } from '@metamask/utils';
+import type { NonEmptyArray } from '@metamask/type-utils';
+import { isObject } from '@metamask/type-utils';
+import { isValidJson } from '@metamask/utils';
 
 import type {
   SnapControllerClearSnapStateAction,

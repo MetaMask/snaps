@@ -1,7 +1,7 @@
 import { handlerEndowments } from '@metamask/snaps-rpc-methods';
 import { checkManifest, indent } from '@metamask/snaps-utils/node';
 import { writeManifest } from '@metamask/snaps-webpack-plugin';
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 import { red, yellow, green } from 'chalk';
 import type { Ora } from 'ora';
 

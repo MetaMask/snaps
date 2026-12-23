@@ -9,7 +9,7 @@ import type {
   GetLocaleResult,
   GetPreferencesResult,
 } from '@metamask/snaps-sdk';
-import type { NonEmptyArray } from '@metamask/utils';
+import type { NonEmptyArray } from '@metamask/type-utils';
 
 import type { MethodHooksObject } from '../utils';
 

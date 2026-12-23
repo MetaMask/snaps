@@ -7,7 +7,8 @@ import {
   normalizeRelative,
   parseJson,
 } from '@metamask/snaps-utils';
-import { assert, assertStruct } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
+import { assertStruct } from '@metamask/utils';
 
 import type { SnapLocation } from './location';
 

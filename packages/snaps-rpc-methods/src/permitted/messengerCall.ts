@@ -11,7 +11,8 @@ import type {
 } from '@metamask/snaps-sdk';
 import type { InferMatching } from '@metamask/snaps-utils';
 import { create, object, StructError, array } from '@metamask/superstruct';
-import type { Json, PendingJsonRpcResponse } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import type { PendingJsonRpcResponse } from '@metamask/utils';
 import { definePattern, JsonStruct } from '@metamask/utils';
 
 import { SnapEndowments } from '../endowments';
@@ -55,6 +56,8 @@ const BLOCKED_MESSENGER_CLIENTS = [
   'MultichainRoutingService',
   'ExecutionService',
   'SnapRegistryController',
+  'SignatureController',
+  'TransactionController',
 ];
 
 const MessengerCallParametersStruct = object({

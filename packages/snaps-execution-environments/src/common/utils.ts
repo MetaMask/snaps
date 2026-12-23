@@ -1,8 +1,9 @@
 import type { RequestArguments } from '@metamask/providers';
 import { rpcErrors } from '@metamask/rpc-errors';
 import { getJsonSizeUnsafe } from '@metamask/snaps-utils';
-import type { Json } from '@metamask/utils';
-import { assert, getSafeJson, isObject } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import { assert, isObject } from '@metamask/type-utils';
+import { getSafeJson } from '@metamask/utils';
 
 import { log } from '../logging';
 

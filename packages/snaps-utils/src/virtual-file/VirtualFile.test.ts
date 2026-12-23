@@ -1,4 +1,4 @@
-import { bytesToHex, stringToBytes } from '@metamask/utils';
+import { bytesToHex, stringToBytes } from '@metamask/byte-utils';
 import { base64 } from '@scure/base';
 
 import { VirtualFile } from './VirtualFile';

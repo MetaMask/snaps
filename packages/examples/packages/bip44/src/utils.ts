@@ -1,5 +1,6 @@
+import { remove0x } from '@metamask/byte-utils';
 import { deriveBIP44AddressKey } from '@metamask/key-tree';
-import { assert, remove0x } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 
 import type { GetAccountParams } from './types';
 

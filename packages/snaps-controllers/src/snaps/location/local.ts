@@ -1,6 +1,7 @@
 import type { SnapManifest, VirtualFile } from '@metamask/snaps-utils';
 import { LocalSnapIdStruct, SnapIdPrefixes } from '@metamask/snaps-utils';
-import { assert, assertStruct } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
+import { assertStruct } from '@metamask/utils';
 
 import type { HttpOptions } from './http';
 import { HttpLocation } from './http';

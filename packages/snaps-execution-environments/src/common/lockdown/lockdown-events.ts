@@ -1,7 +1,7 @@
 // When creating a sandbox, limitation of the events from leaking
 // sensitive objects is required. This is done by overriding own properties
 // of prototypes of all existing events.
-import { hasProperty } from '@metamask/utils';
+import { hasProperty } from '@metamask/type-utils';
 
 /**
  * Targeted Event objects and properties.

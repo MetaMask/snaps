@@ -1,4 +1,4 @@
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 
 import type { EndowmentFactoryOptions } from './commonEndowmentFactory';
 import { rootRealmGlobal } from '../globalObject';

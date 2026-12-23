@@ -397,7 +397,7 @@ functions that can be used to interact with the user interface.
 ```js
 import { installSnap, assertIsAlertDialog } from '@metamask/snaps-jest';
 import { text } from '@metamask/snaps-sdk';
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 
 describe('MySnap', () => {
   it('should do something', async () => {

@@ -1,5 +1,7 @@
-import type { Json, JsonRpcError } from '@metamask/utils';
-import { isJsonRpcError, isObject } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import { isObject } from '@metamask/type-utils';
+import type { JsonRpcError } from '@metamask/utils';
+import { isJsonRpcError } from '@metamask/utils';
 
 import {
   getErrorCause,

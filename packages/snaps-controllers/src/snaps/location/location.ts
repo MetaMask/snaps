@@ -1,6 +1,6 @@
 import type { SnapManifest, VirtualFile } from '@metamask/snaps-utils';
+import { assert } from '@metamask/type-utils';
 import type { SemVerRange } from '@metamask/utils';
-import { assert } from '@metamask/utils';
 
 import { HttpLocation } from './http';
 import { LocalLocation } from './local';

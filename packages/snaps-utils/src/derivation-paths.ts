@@ -1,7 +1,7 @@
 import type { SupportedCurve } from '@metamask/key-tree';
 import slip44 from '@metamask/slip44';
 
-import { isEqual } from './array';
+import { isDerivationPathEqual } from './array';
 
 export type SnapsDerivationPath = {
   path: ['m', ...string[]];
@@ -57,11 +57,6 @@ export const SNAPS_DERIVATION_PATHS: SnapsDerivationPath[] = [
   },
   {
     path: ['m', `44'`, `501'`],
-    curve: 'ed25519',
-    name: 'Solana',
-  },
-  {
-    path: ['m', `44'`, `501'`, "0'", "0'"],
     curve: 'ed25519',
     name: 'Solana',
   },
@@ -215,7 +210,11 @@ export function getSnapDerivationPathName(
 ): string | null {
   const pathMetadata = SNAPS_DERIVATION_PATHS.find(
     (derivationPath) =>
-      derivationPath.curve === curve && isEqual(derivationPath.path, path),
+      derivationPath.curve === curve &&
+      isDerivationPathEqual(
+        derivationPath.path,
+        path.slice(0, derivationPath.path.length),
+      ),
   );
 
   if (pathMetadata) {

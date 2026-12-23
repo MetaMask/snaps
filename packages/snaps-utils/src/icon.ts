@@ -1,4 +1,5 @@
-import { assert, stringToBytes } from '@metamask/utils';
+import { stringToBytes } from '@metamask/byte-utils';
+import { assert } from '@metamask/type-utils';
 
 import { isSvg, parseSvg } from './svg';
 import type { VirtualFile } from './virtual-file';

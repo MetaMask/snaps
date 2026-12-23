@@ -16,7 +16,8 @@ import type {
   SnapRpcHookArgs,
   TruncatedSnap,
 } from '@metamask/snaps-utils';
-import type { Json, JsonRpcParams, JsonRpcRequest } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import type { JsonRpcParams, JsonRpcRequest } from '@metamask/utils';
 
 export type JsonRpcRequestWithOrigin<
   Params extends JsonRpcParams = JsonRpcParams,

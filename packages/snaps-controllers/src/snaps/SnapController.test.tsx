@@ -1,5 +1,6 @@
 import { deriveStateFromMetadata } from '@metamask/base-controller';
 import { encrypt } from '@metamask/browser-passworder';
+import { base64ToBytes, stringToBytes } from '@metamask/byte-utils';
 import {
   createAsyncMiddleware,
   JsonRpcEngine,
@@ -62,14 +63,10 @@ import {
   MOCK_INITIAL_PERMISSIONS,
   MockWindowPostMessageStream,
 } from '@metamask/snaps-utils/test-utils';
-import type { SemVerRange, SemVerVersion, Json } from '@metamask/utils';
-import {
-  assert,
-  AssertionError,
-  base64ToBytes,
-  stringToBytes,
-  createDeferredPromise,
-} from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import { assert, AssertionError } from '@metamask/type-utils';
+import type { SemVerRange, SemVerVersion } from '@metamask/utils';
+import { createDeferredPromise } from '@metamask/utils';
 import { File } from 'buffer';
 import { createReadStream } from 'fs';
 import fetchMock from 'jest-fetch-mock';

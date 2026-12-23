@@ -9,11 +9,8 @@ import {
   string,
   union,
 } from '@metamask/superstruct';
-import {
-  CaipAssetTypeOrIdStruct,
-  CaipAssetTypeStruct,
-  isObject,
-} from '@metamask/utils';
+import { isObject } from '@metamask/type-utils';
+import { CaipAssetTypeOrIdStruct, CaipAssetTypeStruct } from '@metamask/utils';
 
 import { ISO8601DurationStruct } from '../time';
 

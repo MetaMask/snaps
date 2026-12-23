@@ -1,3 +1,9 @@
+import {
+  add0x,
+  bytesToHex,
+  stringToBytes,
+  remove0x,
+} from '@metamask/byte-utils';
 import type { OnRpcRequestHandler } from '@metamask/snaps-sdk';
 import {
   DialogType,
@@ -6,13 +12,7 @@ import {
   MethodNotFoundError,
 } from '@metamask/snaps-sdk';
 import { Box, Copyable, Heading, Text } from '@metamask/snaps-sdk/jsx';
-import {
-  add0x,
-  assert,
-  bytesToHex,
-  stringToBytes,
-  remove0x,
-} from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 import { sign as signEd25519 } from '@noble/ed25519';
 import { sign as signSecp256k1 } from '@noble/secp256k1';
 

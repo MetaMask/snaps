@@ -3,8 +3,9 @@ import {
   MethodNotSupportedError,
   type OnRpcRequestHandler,
 } from '@metamask/snaps-sdk';
+import { assert } from '@metamask/type-utils';
 import type { CaipChainId } from '@metamask/utils';
-import { assert, parseCaipChainId } from '@metamask/utils';
+import { parseCaipChainId } from '@metamask/utils';
 
 import { Evm, Solana } from './modules';
 import type {

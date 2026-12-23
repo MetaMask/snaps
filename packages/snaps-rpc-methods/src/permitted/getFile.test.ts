@@ -1,3 +1,4 @@
+import { stringToBytes } from '@metamask/byte-utils';
 import {
   JsonRpcEngine,
   createOriginMiddleware,
@@ -14,7 +15,6 @@ import type {
   JsonRpcFailure,
   JsonRpcSuccess,
 } from '@metamask/utils';
-import { stringToBytes } from '@metamask/utils';
 
 import type { GetFileMethodActions } from './getFile';
 import { getFileHandler } from './getFile';

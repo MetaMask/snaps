@@ -26,8 +26,8 @@ import {
 } from '@metamask/snaps-utils';
 import type { InferMatching } from '@metamask/snaps-utils';
 import { object, string, optional } from '@metamask/superstruct';
-import type { NonEmptyArray } from '@metamask/utils';
-import { assertExhaustive, hasProperty, isObject } from '@metamask/utils';
+import type { NonEmptyArray } from '@metamask/type-utils';
+import { assertExhaustive, hasProperty, isObject } from '@metamask/type-utils';
 
 import type {
   RateLimitControllerCallAction,

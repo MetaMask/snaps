@@ -4,7 +4,7 @@ import type {
 } from '@metamask/permission-controller';
 import { PermissionType, SubjectType } from '@metamask/permission-controller';
 import { SnapCaveatType } from '@metamask/snaps-utils';
-import type { Json } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
 
 import {
   getCronjobCaveatMapper,

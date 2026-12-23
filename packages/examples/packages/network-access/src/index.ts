@@ -3,7 +3,7 @@ import {
   type OnRpcRequestHandler,
   type OnWebSocketEventHandler,
 } from '@metamask/snaps-sdk';
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 
 import type { UrlParams } from './types';
 

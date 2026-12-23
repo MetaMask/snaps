@@ -1,5 +1,5 @@
+import type { Hex } from '@metamask/byte-utils';
 import type { PartialHDPathTuple5 } from '@metamask/key-tree';
-import type { Hex } from '@metamask/utils';
 
 /**
  * A BIP-44 path is of the form:

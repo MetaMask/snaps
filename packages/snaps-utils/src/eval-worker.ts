@@ -1,7 +1,7 @@
 // eslint-disable-next-line import-x/no-unassigned-import
 import 'ses/lockdown';
 
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 import { readFileSync } from 'fs';
 
 import type { HandlerType } from './handlers';

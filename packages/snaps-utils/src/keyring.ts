@@ -7,7 +7,7 @@ import {
   object,
   optional,
 } from '@metamask/superstruct';
-import type { AssertionErrorConstructor } from '@metamask/utils';
+import type { AssertionErrorConstructor } from '@metamask/type-utils';
 import { assertStruct, CaipChainIdStruct } from '@metamask/utils';
 
 /**

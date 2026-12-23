@@ -1,5 +1,5 @@
 import type { rpcErrors } from '@metamask/rpc-errors';
-import type { Json } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
 
 import { SnapError } from '../errors';
 

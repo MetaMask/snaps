@@ -18,7 +18,8 @@ import {
   ISO8601DurationStruct,
 } from '@metamask/snaps-utils';
 import { StructError, create, object } from '@metamask/superstruct';
-import { hasProperty, type PendingJsonRpcResponse } from '@metamask/utils';
+import { hasProperty } from '@metamask/type-utils';
+import type { PendingJsonRpcResponse } from '@metamask/utils';
 
 import { SnapEndowments } from '../endowments';
 import type {

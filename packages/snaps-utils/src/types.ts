@@ -2,7 +2,7 @@ import type { UriOptions } from '@metamask/snaps-sdk';
 import { uri } from '@metamask/snaps-sdk';
 import { is, optional, size, string, type } from '@metamask/superstruct';
 import type { Infer } from '@metamask/superstruct';
-import type { Json } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
 import { definePattern, VersionStruct } from '@metamask/utils';
 
 import type { SnapCaveatType } from './caveats';

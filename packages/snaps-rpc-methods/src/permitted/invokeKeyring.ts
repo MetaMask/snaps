@@ -15,8 +15,9 @@ import {
   SnapCaveatType,
   WALLET_SNAP_PERMISSION_KEY,
 } from '@metamask/snaps-utils';
-import type { PendingJsonRpcResponse, Json } from '@metamask/utils';
-import { hasProperty } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import { hasProperty } from '@metamask/type-utils';
+import type { PendingJsonRpcResponse } from '@metamask/utils';
 
 import { getValidatedParams } from './invokeSnapSugar';
 import type {

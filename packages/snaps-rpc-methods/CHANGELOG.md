@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Use `@metamask/type-utils` and `@metamask/byte-utils` instead of `@metamask/utils` for moved helpers ([#4238](https://github.com/MetaMask/snaps/pull/4238))
+
+## [20.0.1]
+
+### Changed
+
+- Bump `@metamask/json-rpc-engine` from `11.0.0` to `11.1.0` ([#4233](https://github.com/MetaMask/snaps/pull/4233))
+- Bump `@metamask/utils` from `12.0.2` to `12.1.0` ([#4209](https://github.com/MetaMask/snaps/pull/4209))
+- Bump `@metamask/permission-controller` from `15.0.0` to `16.0.0` ([#4219](https://github.com/MetaMask/snaps/pull/4219))
+
+### Fixed
+
+- Block `SignatureController` and `TransactionController` in `snap_messengerCall` ([#4234](https://github.com/MetaMask/snaps/pull/4234))
+
 ## [20.0.0]
 
 ### Changed
@@ -704,7 +720,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - The version of the package no longer needs to match the version of all other
     MetaMask Snaps packages.
 
-[Unreleased]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-rpc-methods@20.0.0...HEAD
+[Unreleased]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-rpc-methods@20.0.1...HEAD
+[20.0.1]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-rpc-methods@20.0.0...@metamask/snaps-rpc-methods@20.0.1
 [20.0.0]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-rpc-methods@19.0.0...@metamask/snaps-rpc-methods@20.0.0
 [19.0.0]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-rpc-methods@18.0.0...@metamask/snaps-rpc-methods@19.0.0
 [18.0.0]: https://github.com/MetaMask/snaps/compare/@metamask/snaps-rpc-methods@17.2.0...@metamask/snaps-rpc-methods@18.0.0

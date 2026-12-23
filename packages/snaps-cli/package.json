@@ -64,13 +64,15 @@
     "test:watch": "jest --watch"
   },
   "dependencies": {
+    "@metamask/byte-utils": "^0.1.0",
     "@metamask/snaps-rpc-methods": "workspace:^",
     "@metamask/snaps-sandbox": "workspace:^",
     "@metamask/snaps-sdk": "workspace:^",
     "@metamask/snaps-utils": "workspace:^",
     "@metamask/snaps-webpack-plugin": "workspace:^",
     "@metamask/superstruct": "^3.4.1",
-    "@metamask/utils": "^12.0.2",
+    "@metamask/type-utils": "^0.1.0",
+    "@metamask/utils": "^12.1.0",
     "@swc/core": "1.11.31",
     "assert": "^2.0.0",
     "browserify-zlib": "^0.2.0",

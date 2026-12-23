@@ -3,6 +3,7 @@ import type {
   ControllerStateChangeEvent,
 } from '@metamask/base-controller';
 import { BaseController } from '@metamask/base-controller';
+import type { Hex } from '@metamask/byte-utils';
 import type { Messenger } from '@metamask/messenger';
 import type {
   SnapsRegistryDatabase,
@@ -11,9 +12,9 @@ import type {
 import { verify } from '@metamask/snaps-registry';
 import { getTargetVersion } from '@metamask/snaps-utils';
 import type { Infer } from '@metamask/superstruct';
-import type { Hex, SemVerRange, SemVerVersion } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
+import type { SemVerRange, SemVerVersion } from '@metamask/utils';
 import {
-  assert,
   assertIsSemVerRange,
   Duration,
   inMilliseconds,
@@ -258,11 +259,7 @@ export class SnapRegistryController extends BaseController<
     }
 
     try {
-      const [database, signature] = await Promise.all([
-        this.#safeFetch(this.#url.registry),
-        this.#safeFetch(this.#url.signature),
-      ]);
-
+      const signature = await this.#safeFetch(this.#url.signature);
       const signatureJson = JSON.parse(signature);
 
       // If the signature matches the existing state, we can skip verification and don't need to update the database.
@@ -275,6 +272,7 @@ export class SnapRegistryController extends BaseController<
         return;
       }
 
+      const database = await this.#safeFetch(this.#url.registry);
       await this.#verifySignature(database, signatureJson);
 
       this.update((state) => {

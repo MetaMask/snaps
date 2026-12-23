@@ -9,7 +9,7 @@ import {
   validateFetchedSnap,
   HandlerType,
 } from '@metamask/snaps-utils';
-import type { Json } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
 import deepEqual from 'fast-deep-equal';
 
 import type { SnapLocation } from './snaps';

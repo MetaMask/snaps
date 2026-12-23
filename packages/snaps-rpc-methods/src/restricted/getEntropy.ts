@@ -10,7 +10,7 @@ import type { GetEntropyParams, GetEntropyResult } from '@metamask/snaps-sdk';
 import { SIP_6_MAGIC_VALUE } from '@metamask/snaps-utils';
 import type { Infer } from '@metamask/superstruct';
 import { literal, object, optional, string } from '@metamask/superstruct';
-import type { NonEmptyArray } from '@metamask/utils';
+import type { NonEmptyArray } from '@metamask/type-utils';
 import { assertStruct } from '@metamask/utils';
 
 import type { KeyringControllerWithKeyringV2UnsafeAction } from '../types';

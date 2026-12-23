@@ -1,4 +1,4 @@
-import type { Json } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
 
 import type { ComponentOrElement } from '..';
 import type { EnumToUnion } from '../../internals';

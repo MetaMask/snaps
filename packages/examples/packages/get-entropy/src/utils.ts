@@ -1,4 +1,4 @@
-import { remove0x } from '@metamask/utils';
+import { remove0x } from '@metamask/byte-utils';
 
 /**
  * Derive entropy which can be used as private key using the `snap_getEntropy`

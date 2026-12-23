@@ -1,6 +1,6 @@
 {
   "name": "@metamask/snaps-rpc-methods",
-  "version": "20.0.0",
+  "version": "20.0.1",
   "description": "MetaMask Snaps JSON-RPC method implementations",
   "keywords": [
     "MetaMask",
@@ -57,20 +57,22 @@
     "test:watch": "jest --watch"
   },
   "dependencies": {
+    "@metamask/byte-utils": "^0.1.0",
     "@metamask/key-tree": "^11.0.0",
-    "@metamask/permission-controller": "^15.0.0",
+    "@metamask/permission-controller": "^16.0.0",
     "@metamask/rpc-errors": "^7.0.3",
     "@metamask/snaps-sdk": "workspace:^",
     "@metamask/snaps-utils": "workspace:^",
     "@metamask/superstruct": "^3.4.1",
-    "@metamask/utils": "^12.0.2",
+    "@metamask/type-utils": "^0.1.0",
+    "@metamask/utils": "^12.1.0",
     "@noble/hashes": "^1.7.1",
     "async-mutex": "^0.5.0"
   },
   "devDependencies": {
     "@lavamoat/allow-scripts": "^4.0.0",
     "@metamask/auto-changelog": "^7.0.1",
-    "@metamask/json-rpc-engine": "^11.0.0",
+    "@metamask/json-rpc-engine": "^11.1.0",
     "@metamask/messenger": "^3.0.0",
     "@swc/core": "1.11.31",
     "@swc/jest": "^0.2.38",

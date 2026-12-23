@@ -7,8 +7,8 @@ import type { Messenger } from '@metamask/messenger';
 import type { PermissionControllerExecuteRestrictedMethodAction } from '@metamask/permission-controller';
 import { rpcErrors } from '@metamask/rpc-errors';
 import type { InvokeSnapParams, InvokeSnapResult } from '@metamask/snaps-sdk';
+import { isObject } from '@metamask/type-utils';
 import type { PendingJsonRpcResponse } from '@metamask/utils';
-import { isObject } from '@metamask/utils';
 
 import { WALLET_SNAP_PERMISSION_KEY } from '../restricted/invokeSnap';
 import type { JsonRpcRequestWithOrigin } from '../types';

@@ -1,3 +1,4 @@
+import { bytesToHex, stringToBytes } from '@metamask/byte-utils';
 import type { OnRpcRequestHandler } from '@metamask/snaps-sdk';
 import {
   DialogType,
@@ -5,7 +6,6 @@ import {
   UserRejectedRequestError,
 } from '@metamask/snaps-sdk';
 import { Box, Copyable, Heading, Text } from '@metamask/snaps-sdk/jsx';
-import { bytesToHex, stringToBytes } from '@metamask/utils';
 import { sign } from '@noble/bls12-381';
 
 import type { SignMessageParams } from './types';

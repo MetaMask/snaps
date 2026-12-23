@@ -7,8 +7,8 @@ import {
   literal as superstructLiteral,
   union as superstructUnion,
 } from '@metamask/superstruct';
-import type { PlainObject } from '@metamask/utils';
-import { hasProperty, isObject } from '@metamask/utils';
+import type { RuntimeObject as PlainObject } from '@metamask/type-utils';
+import { hasProperty, isObject } from '@metamask/type-utils';
 
 import type { EnumToUnion } from './helpers';
 

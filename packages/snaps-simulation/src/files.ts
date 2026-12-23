@@ -1,8 +1,8 @@
+import { bytesToBase64 } from '@metamask/byte-utils';
 import type { File } from '@metamask/snaps-sdk';
 import { AuxiliaryFileEncoding } from '@metamask/snaps-sdk';
 import type { VirtualFile } from '@metamask/snaps-utils';
 import { encodeAuxiliaryFile, normalizeRelative } from '@metamask/snaps-utils';
-import { bytesToBase64 } from '@metamask/utils';
 import { readFile, stat } from 'fs/promises';
 import mime from 'mime';
 import { basename, extname, resolve } from 'path';

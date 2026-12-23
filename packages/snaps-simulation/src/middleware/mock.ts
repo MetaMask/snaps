@@ -2,7 +2,8 @@ import {
   createAsyncMiddleware,
   type JsonRpcMiddleware,
 } from '@metamask/json-rpc-engine';
-import type { Json, JsonRpcParams } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import type { JsonRpcParams } from '@metamask/utils';
 
 import type { Store } from '../store';
 import { getJsonRpcMocks, removeJsonRpcMock } from '../store/mocks';

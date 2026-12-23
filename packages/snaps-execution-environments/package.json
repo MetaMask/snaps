@@ -76,15 +76,16 @@
     "test:watch": "jest --watch"
   },
   "dependencies": {
-    "@metamask/json-rpc-engine": "^11.0.0",
+    "@metamask/json-rpc-engine": "^11.1.0",
     "@metamask/object-multiplex": "^2.1.0",
-    "@metamask/post-message-stream": "^10.0.0",
+    "@metamask/post-message-stream": "^10.0.1",
     "@metamask/providers": "^22.1.1",
     "@metamask/rpc-errors": "^7.0.3",
     "@metamask/snaps-sdk": "workspace:^",
     "@metamask/snaps-utils": "workspace:^",
     "@metamask/superstruct": "^3.4.1",
-    "@metamask/utils": "^12.0.2",
+    "@metamask/type-utils": "^0.1.0",
+    "@metamask/utils": "^12.1.0",
     "readable-stream": "^3.6.2"
   },
   "devDependencies": {
@@ -117,7 +118,7 @@
     "serve-handler": "^6.1.5",
     "ses": "^2.3.0",
     "stream-browserify": "^3.0.0",
-    "terser": "^5.17.7",
+    "terser": "^5.51.3",
     "ts-loader": "^9.5.2",
     "tsconfig-paths-webpack-plugin": "^4.0.1",
     "tsx": "^4.20.3",

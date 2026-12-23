@@ -10,7 +10,8 @@ import type {
   InstallSnapOptions,
   SnapHelpers,
 } from '@metamask/snaps-simulation';
-import { assert, createModuleLogger } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
+import { createModuleLogger } from '@metamask/utils';
 import type { Server } from 'http';
 import NodeEnvironment from 'jest-environment-node';
 import type { AddressInfo } from 'net';

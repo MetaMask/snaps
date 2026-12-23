@@ -8,7 +8,8 @@ import {
   spy,
   sleep,
 } from '@metamask/snaps-utils/test-utils';
-import { assertIsJsonRpcSuccess, isPlainObject, assert } from '@metamask/utils';
+import { isPlainObject, assert } from '@metamask/type-utils';
+import { assertIsJsonRpcSuccess } from '@metamask/utils';
 import { describe, expect, it, beforeAll } from 'vitest';
 
 import {

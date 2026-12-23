@@ -1,10 +1,7 @@
+import { bytesToBase64, stringToBytes } from '@metamask/byte-utils';
 import { MethodNotSupportedError } from '@metamask/snaps-sdk';
 import type { CaipAccountId } from '@metamask/utils';
-import {
-  bytesToBase64,
-  parseCaipAccountId,
-  stringToBytes,
-} from '@metamask/utils';
+import { parseCaipAccountId } from '@metamask/utils';
 
 import { Module } from './base';
 

@@ -14,6 +14,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Headers the Snap sets itself are not overwritten.
   - Allow `URL` for `@metamask/snaps-utils` in the LavaMoat policies of the iframe, Node.js and WebView executors.
 
+### Changed
+
+- Use `@metamask/type-utils` instead of `@metamask/utils` for moved helpers ([#4238](https://github.com/MetaMask/snaps/pull/4238))
+
 ## [11.3.4]
 
 ### Changed

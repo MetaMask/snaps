@@ -1,15 +1,15 @@
+import type { Hex } from '@metamask/byte-utils';
 import {
-  MethodNotFoundError,
-  type OnRpcRequestHandler,
-} from '@metamask/snaps-sdk';
-import type { Hex } from '@metamask/utils';
-import {
-  assert,
   stringToBytes,
   bytesToHex,
   hexToNumber,
   numberToHex,
-} from '@metamask/utils';
+} from '@metamask/byte-utils';
+import {
+  MethodNotFoundError,
+  type OnRpcRequestHandler,
+} from '@metamask/snaps-sdk';
+import { assert } from '@metamask/type-utils';
 
 import type {
   BaseParams,

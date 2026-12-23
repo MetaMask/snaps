@@ -3,6 +3,7 @@ import type {
   ControllerStateChangeEvent,
 } from '@metamask/base-controller';
 import { BaseController } from '@metamask/base-controller';
+import { hexToBigInt } from '@metamask/byte-utils';
 import type { Messenger } from '@metamask/messenger';
 import type {
   Caveat,
@@ -16,7 +17,7 @@ import {
 } from '@metamask/snaps-rpc-methods';
 import type { Json, SnapId } from '@metamask/snaps-sdk';
 import { HandlerType } from '@metamask/snaps-utils';
-import { hasProperty, hexToBigInt } from '@metamask/utils';
+import { hasProperty } from '@metamask/type-utils';
 
 import type { SnapInterfaceControllerDeleteInterfaceAction } from '../interface';
 import type {

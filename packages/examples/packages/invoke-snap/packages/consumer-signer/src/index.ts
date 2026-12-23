@@ -1,9 +1,10 @@
+import { bytesToHex, stringToBytes } from '@metamask/byte-utils';
 import {
   InvalidParamsError,
   MethodNotFoundError,
   type OnRpcRequestHandler,
 } from '@metamask/snaps-sdk';
-import { assert, bytesToHex, stringToBytes } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 import { keccak_256 as keccak256 } from '@noble/hashes/sha3';
 
 import type { BIP44Path, SignMessageParams } from './types';

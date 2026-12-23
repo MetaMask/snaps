@@ -5,8 +5,9 @@ import type {
 } from '@metamask/permission-controller';
 import { rpcErrors } from '@metamask/rpc-errors';
 import { MaxRequestTimeStruct, SnapCaveatType } from '@metamask/snaps-utils';
-import type { AssertionErrorConstructor, Json } from '@metamask/utils';
-import { assertStruct, hasProperty, isObject } from '@metamask/utils';
+import type { AssertionErrorConstructor, Json } from '@metamask/type-utils';
+import { hasProperty, isObject } from '@metamask/type-utils';
+import { assertStruct } from '@metamask/utils';
 
 import type { CaveatMapperFunction, CaveatMapperReturnValue } from './generic';
 

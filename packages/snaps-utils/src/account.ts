@@ -1,5 +1,6 @@
 import type { SnapId } from '@metamask/snaps-sdk';
-import type { Json, CaipAccountId, CaipChainId } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import type { CaipAccountId, CaipChainId } from '@metamask/utils';
 import { KnownCaipNamespace, parseCaipChainId } from '@metamask/utils';
 
 /**

@@ -5,7 +5,8 @@ import type {
   RequestArguments,
 } from '@metamask/providers';
 import { logError } from '@metamask/snaps-utils';
-import { assert, type JsonRpcError, type JsonRpcParams } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
+import type { JsonRpcError, JsonRpcParams } from '@metamask/utils';
 import type { BaseQueryFn } from '@reduxjs/toolkit/query/react';
 import { createApi } from '@reduxjs/toolkit/query/react';
 

@@ -7,7 +7,7 @@
     "url": "https://github.com/MetaMask/snaps.git"
   },
   "source": {
-    "shasum": "7DMVFYlRVSnWYq64qrwQ4HH9I8rqagPtrDZqOYHSnnQ=",
+    "shasum": "DmiyY4V1D71yFrX4O5pPba7dU8qFiUdqftQNPNMMbzY=",
     "location": {
       "npm": {
         "filePath": "dist/bundle.js",

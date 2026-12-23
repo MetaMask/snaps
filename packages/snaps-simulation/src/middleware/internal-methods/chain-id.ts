@@ -1,12 +1,9 @@
+import { bigIntToHex } from '@metamask/byte-utils';
 import type {
   JsonRpcEngineEndCallback,
   JsonRpcEngineNextCallback,
 } from '@metamask/json-rpc-engine';
-import {
-  bigIntToHex,
-  parseCaipChainId,
-  type PendingJsonRpcResponse,
-} from '@metamask/utils';
+import { parseCaipChainId, type PendingJsonRpcResponse } from '@metamask/utils';
 
 import type { InternalMethodsMiddlewareHooks } from './middleware';
 import type { ScopedJsonRpcRequest } from '../multichain';

@@ -1,3 +1,9 @@
+import {
+  add0x,
+  concatBytes,
+  createDataView,
+  stringToBytes,
+} from '@metamask/byte-utils';
 import type {
   HardenedBIP32Node,
   BIP32Node,
@@ -9,14 +15,7 @@ import type { Messenger } from '@metamask/messenger';
 import { rpcErrors } from '@metamask/rpc-errors';
 import type { MagicValue } from '@metamask/snaps-utils';
 import { array, refine, string } from '@metamask/superstruct';
-import {
-  assertExhaustive,
-  add0x,
-  assert,
-  concatBytes,
-  createDataView,
-  stringToBytes,
-} from '@metamask/utils';
+import { assertExhaustive, assert } from '@metamask/type-utils';
 import { keccak_256 as keccak256 } from '@noble/hashes/sha3';
 
 import { SnapEndowments } from './endowments';

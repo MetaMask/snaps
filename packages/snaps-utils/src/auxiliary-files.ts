@@ -1,5 +1,6 @@
+import { bytesToHex, bytesToString } from '@metamask/byte-utils';
 import { AuxiliaryFileEncoding } from '@metamask/snaps-sdk';
-import { assert, bytesToHex, bytesToString } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 
 import { decodeBase64 } from './base64';
 import { MAX_FILE_SIZE } from './constants';

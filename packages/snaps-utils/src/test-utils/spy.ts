@@ -1,4 +1,4 @@
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 
 export type SpyFunction<Args, Result> = {
   (...args: Args[]): Result;

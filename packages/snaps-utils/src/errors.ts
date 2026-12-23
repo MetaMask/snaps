@@ -13,8 +13,9 @@ import {
 } from '@metamask/snaps-sdk';
 import type { Struct } from '@metamask/superstruct';
 import { lazy, nullable, object, string } from '@metamask/superstruct';
-import type { Json } from '@metamask/utils';
-import { isObject, isJsonRpcError } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import { isObject } from '@metamask/type-utils';
+import { isJsonRpcError } from '@metamask/utils';
 
 export const SNAP_ERROR_WRAPPER_CODE = -31001;
 export const SNAP_ERROR_WRAPPER_MESSAGE = 'Wrapped Snap Error';

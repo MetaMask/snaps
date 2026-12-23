@@ -1,5 +1,6 @@
 import type { ControllerStateChangeEvent } from '@metamask/base-controller';
-import type { Hex, Json } from '@metamask/utils';
+import type { Hex } from '@metamask/byte-utils';
+import type { Json } from '@metamask/type-utils';
 
 // Partial types that should overlap with types from controllers.
 export type TransactionMeta = {

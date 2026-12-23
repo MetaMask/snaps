@@ -1,4 +1,5 @@
-import { assert, bytesToBase64 } from '@metamask/utils';
+import { bytesToBase64 } from '@metamask/byte-utils';
+import { assert } from '@metamask/type-utils';
 
 /**
  * Get raw image data from a URL.

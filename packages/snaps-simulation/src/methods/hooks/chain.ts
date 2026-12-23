@@ -1,4 +1,4 @@
-import type { Hex } from '@metamask/utils';
+import type { Hex } from '@metamask/byte-utils';
 import type { SagaIterator } from 'redux-saga';
 import { put } from 'redux-saga/effects';
 

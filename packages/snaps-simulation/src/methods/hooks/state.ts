@@ -1,5 +1,5 @@
 import { parseJson } from '@metamask/snaps-utils';
-import type { Json } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
 import type { SagaIterator } from 'redux-saga';
 import { put, select } from 'redux-saga/effects';
 

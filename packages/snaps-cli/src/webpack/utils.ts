@@ -1,4 +1,4 @@
-import { bytesToBase64 } from '@metamask/utils';
+import { bytesToBase64 } from '@metamask/byte-utils';
 import { dim } from 'chalk';
 import { promises as fs } from 'fs';
 import { builtinModules } from 'module';

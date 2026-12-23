@@ -1,5 +1,5 @@
+import { bytesToHex, stringToBytes } from '@metamask/byte-utils';
 import { AuxiliaryFileEncoding } from '@metamask/snaps-sdk';
-import { bytesToHex, stringToBytes } from '@metamask/utils';
 import { base64 } from '@scure/base';
 
 import { encodeAuxiliaryFile, validateAuxiliaryFiles } from './auxiliary-files';

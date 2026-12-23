@@ -6,7 +6,8 @@
 // Using https://github.com/vfile/vfile would be helpful, but they only support ESM and we need to support CommonJS.
 // https://github.com/gulpjs/vinyl is also good, but they normalize paths, which we can't do, because
 // we're calculating checksums based on original path.
-import { assert, bytesToHex } from '@metamask/utils';
+import { bytesToHex } from '@metamask/byte-utils';
+import { assert } from '@metamask/type-utils';
 import { base64 } from '@scure/base';
 
 import { deepClone } from '../deep-clone';

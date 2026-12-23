@@ -1,4 +1,4 @@
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 import type { ChildProcess } from 'child_process';
 import { fork } from 'child_process';
 import EventEmitter from 'events';

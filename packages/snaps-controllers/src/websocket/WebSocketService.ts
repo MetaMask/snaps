@@ -2,7 +2,8 @@ import type { Messenger } from '@metamask/messenger';
 import { rpcErrors } from '@metamask/rpc-errors';
 import type { SnapId, WebSocketEvent } from '@metamask/snaps-sdk';
 import { HandlerType, isEqual, logError } from '@metamask/snaps-utils';
-import { assert, createDeferredPromise } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
+import { createDeferredPromise } from '@metamask/utils';
 import { nanoid } from 'nanoid';
 
 import type { WebSocketServiceMethodActions } from './WebSocketService-method-action-types';

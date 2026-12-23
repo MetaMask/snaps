@@ -12,8 +12,8 @@ module.exports = deepmerge(baseConfig, {
     global: {
       branches: 97.41,
       functions: 98.88,
-      lines: 99.22,
-      statements: 98.95,
+      lines: 99.23,
+      statements: 98.96,
     },
   },
 });

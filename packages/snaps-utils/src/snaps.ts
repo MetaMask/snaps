@@ -20,8 +20,9 @@ import {
   string,
   validate,
 } from '@metamask/superstruct';
-import type { Json } from '@metamask/utils';
-import { assert, isObject, assertStruct, definePattern } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
+import { assert, isObject } from '@metamask/type-utils';
+import { assertStruct, definePattern } from '@metamask/utils';
 import { base64 } from '@scure/base';
 import stableStringify from 'fast-json-stable-stringify';
 import validateNPMPackage from 'validate-npm-package-name';

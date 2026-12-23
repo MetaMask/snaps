@@ -1,5 +1,5 @@
 import type { TraceContext } from '@metamask/snaps-utils';
-import { assert } from '@metamask/utils';
+import { assert } from '@metamask/type-utils';
 
 import type { EndowmentFactoryOptions } from './commonEndowmentFactory';
 import { withTeardown } from '../utils';

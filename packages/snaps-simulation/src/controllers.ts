@@ -1,3 +1,4 @@
+import type { Hex } from '@metamask/byte-utils';
 import {
   caip25CaveatBuilder,
   Caip25CaveatType,
@@ -28,7 +29,6 @@ import {
 } from '@metamask/snaps-rpc-methods';
 import type { SnapId } from '@metamask/snaps-sdk';
 import type { SnapManifest } from '@metamask/snaps-utils';
-import type { Hex } from '@metamask/utils';
 import { getSafeJson } from '@metamask/utils';
 
 import { getPermissionSpecifications } from './methods';

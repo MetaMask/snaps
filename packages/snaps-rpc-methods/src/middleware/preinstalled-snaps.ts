@@ -4,12 +4,11 @@ import type {
   RequestedPermissions,
 } from '@metamask/permission-controller';
 import { isEqual } from '@metamask/snaps-utils';
-import {
-  type CaipAccountId,
-  type CaipChainId,
-  hasProperty,
-  type Json,
-  type JsonRpcParams,
+import { hasProperty, type Json } from '@metamask/type-utils';
+import type {
+  CaipAccountId,
+  CaipChainId,
+  JsonRpcParams,
 } from '@metamask/utils';
 
 import { SnapEndowments } from '../endowments';

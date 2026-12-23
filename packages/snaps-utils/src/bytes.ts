@@ -1,4 +1,4 @@
-import { stringToBytes } from '@metamask/utils';
+import { stringToBytes } from '@metamask/byte-utils';
 
 import { VirtualFile } from './virtual-file/VirtualFile';
 

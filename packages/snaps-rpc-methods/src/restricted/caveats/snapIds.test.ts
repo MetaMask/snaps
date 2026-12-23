@@ -2,7 +2,7 @@ import type { Caveat, OriginString } from '@metamask/permission-controller';
 import type { SnapId } from '@metamask/snaps-utils';
 import { SnapCaveatType } from '@metamask/snaps-utils';
 import { MOCK_SNAP_ID, MOCK_ORIGIN } from '@metamask/snaps-utils/test-utils';
-import type { Json } from '@metamask/utils';
+import type { Json } from '@metamask/type-utils';
 
 import {
   validateSnapIdsCaveat,
