@@ -106,6 +106,11 @@ export const SNAPS_DERIVATION_PATHS: SnapsDerivationPath[] = [
     name: 'Stellar',
   },
   {
+    path: ['m', `44'`, `165'`],
+    curve: 'ed25519',
+    name: 'Nano (XNO)',
+  },
+  {
     path: ['m', `44'`, `931'`],
     curve: 'secp256k1',
     name: 'THORChain (RUNE)',
