@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Add Nano (XNO) to the known Snap derivation paths ([#4242](https://github.com/MetaMask/snaps/pull/4242))
+
 ### Changed
 
 - Use `@metamask/type-utils` and `@metamask/byte-utils` instead of `@metamask/utils` for moved helpers ([#4238](https://github.com/MetaMask/snaps/pull/4238))

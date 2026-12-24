@@ -16,6 +16,12 @@ describe('getSnapDerivationPathName', () => {
     );
   });
 
+  it('returns a name for the Nano ed25519 path', () => {
+    expect(
+      getSnapDerivationPathName(['m', `44'`, `165'`, `0'`], 'ed25519'),
+    ).toBe('Nano (XNO)');
+  });
+
   it("returns a name from the hardcoded list starting with `1852'`, `1815'`", () => {
     expect(
       getSnapDerivationPathName(['m', `1852'`, `1815'`], 'ed25519Bip32'),
