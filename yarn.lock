@@ -3156,6 +3156,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@lavamoat/aa@npm:^5.0.3":
+  version: 5.0.3
+  resolution: "@lavamoat/aa@npm:5.0.3"
+  dependencies:
+    resolve: "npm:1.22.14"
+  bin:
+    lavamoat-ls: src/cli.js
+  checksum: 10/dbf40253045b23ad9cc4661ba07e64d82b74068927e08398d81adf1d87e1e3150cc0af04f4fd96335e3b7f191a574e143f46bbfa925d8fa9a0b70342f5a70c47
+  languageName: node
+  linkType: hard
+
 "@lavamoat/allow-scripts@npm:^4.0.0":
   version: 4.0.0
   resolution: "@lavamoat/allow-scripts@npm:4.0.0"
@@ -4850,7 +4861,7 @@ __metadata:
     jest-environment-node: "npm:^29.5.0"
     jest-fetch-mock: "npm:^3.0.3"
     jest-silent-reporter: "npm:^0.6.0"
-    lavamoat: "npm:^11.1.8"
+    lavamoat: "npm:^11.1.9"
     prettier: "npm:^3.3.3"
     readable-stream: "npm:^3.6.2"
     rimraf: "npm:^4.1.2"
@@ -12621,6 +12632,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"hasown@npm:^2.0.4":
+  version: 2.0.4
+  resolution: "hasown@npm:2.0.4"
+  dependencies:
+    function-bind: "npm:^1.1.2"
+  checksum: 10/13823863ae48161068b4c51606a3128451c66f14545a5169d667fe9fca168dcd38c27570c7a299e32ef844b8da3d55def7fe88602f8970d4311fb543ee88001a
+  languageName: node
+  linkType: hard
+
 "he@npm:^1.2.0":
   version: 1.2.0
   resolution: "he@npm:1.2.0"
@@ -13140,6 +13160,15 @@ __metadata:
   dependencies:
     hasown: "npm:^2.0.2"
   checksum: 10/452b2c2fb7f889cbbf7e54609ef92cf6c24637c568acc7e63d166812a0fb365ae8a504c333a29add8bdb1686704068caa7f4e4b639b650dde4f00a038b8941fb
+  languageName: node
+  linkType: hard
+
+"is-core-module@npm:^2.18.0":
+  version: 2.19.0
+  resolution: "is-core-module@npm:2.19.0"
+  dependencies:
+    hasown: "npm:^2.0.4"
+  checksum: 10/8b718ae8d5f8908e6fcb118e9d1159e255c6031f3f6eea731d1af0943e0a38914521003dd01df843003c3e4b41a5d171f710a3c83352fd345b05dd5275ad59ce
   languageName: node
   linkType: hard
 
@@ -14318,6 +14347,21 @@ __metadata:
   languageName: node
   linkType: hard
 
+"lavamoat-core@npm:^19.0.3":
+  version: 19.0.3
+  resolution: "lavamoat-core@npm:19.0.3"
+  dependencies:
+    "@babel/types": "npm:7.29.7"
+    "@lavamoat/types": "npm:^2.0.1"
+    json-stable-stringify: "npm:1.3.0"
+    lavamoat-tofu: "npm:^9.1.1"
+    ses: "npm:2.4.1"
+  bin:
+    lavamoat-sort-policy: src/policy-sort-cli.js
+  checksum: 10/d6c940317410f97449a37ea090b03df393eaaf3972bea6125c47f93a38678ab7b4c37bc92651efd1f10a58c960cb102ab820fda40df2ab7b1801d270f6228612
+  languageName: node
+  linkType: hard
+
 "lavamoat-tofu@npm:^9.1.1":
   version: 9.1.1
   resolution: "lavamoat-tofu@npm:9.1.1"
@@ -14334,24 +14378,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lavamoat@npm:^11.1.8":
-  version: 11.1.8
-  resolution: "lavamoat@npm:11.1.8"
+"lavamoat@npm:^11.1.9":
+  version: 11.1.9
+  resolution: "lavamoat@npm:11.1.9"
   dependencies:
     "@babel/code-frame": "npm:7.29.7"
     "@babel/highlight": "npm:7.25.9"
-    "@lavamoat/aa": "npm:^5.0.2"
+    "@lavamoat/aa": "npm:^5.0.3"
     bindings: "npm:1.5.0"
     htmlescape: "npm:1.1.1"
-    lavamoat-core: "npm:^19.0.2"
+    lavamoat-core: "npm:^19.0.3"
     lavamoat-tofu: "npm:^9.1.1"
     node-gyp-build: "npm:4.8.4"
-    resolve: "npm:1.22.12"
+    resolve: "npm:1.22.14"
     yargs: "npm:17.7.3"
   bin:
     lavamoat: src/cli.js
     lavamoat-run-command: src/run-command.js
-  checksum: 10/b811739c8fc534bd8326729fb8253168a488ecbbeb21a5af6f91ce23f036f60c112dea25c9a18674f384a4db778eb4ff2f256dd68e1ce4047098c885c3dafd68
+  checksum: 10/46ab076aba6f911177da7a9ee6c62f153bc3ecddbb11b657da7614ec0280b331137d5a363cf8b6e7e12f2201f4645c4c3a9735f64bb77adfee7a6760c9bba8cd
   languageName: node
   linkType: hard
 
@@ -16845,6 +16889,20 @@ __metadata:
   languageName: node
   linkType: hard
 
+"resolve@npm:1.22.14":
+  version: 1.22.14
+  resolution: "resolve@npm:1.22.14"
+  dependencies:
+    es-errors: "npm:^1.3.0"
+    is-core-module: "npm:^2.18.0"
+    path-parse: "npm:^1.0.7"
+    supports-preserve-symlinks-flag: "npm:^1.0.0"
+  bin:
+    resolve: bin/resolve
+  checksum: 10/a2db880eca03537f6f619cfecf35ad7058ac7ed72509a45c9e4b0d4945cd2e171a1106df56ec8d4a088d7973e93bbe7d932315dbb3b665ca5e5b3cd51938ff52
+  languageName: node
+  linkType: hard
+
 "resolve@patch:resolve@npm%3A1.22.12#optional!builtin<compat/resolve>, resolve@patch:resolve@npm%3A^1.14.2#optional!builtin<compat/resolve>, resolve@patch:resolve@npm%3A^1.17.0#optional!builtin<compat/resolve>, resolve@patch:resolve@npm%3A^1.19.0#optional!builtin<compat/resolve>, resolve@patch:resolve@npm%3A^1.20.0#optional!builtin<compat/resolve>, resolve@patch:resolve@npm%3A^1.22.1#optional!builtin<compat/resolve>, resolve@patch:resolve@npm%3A^1.22.3#optional!builtin<compat/resolve>, resolve@patch:resolve@npm%3A^1.22.4#optional!builtin<compat/resolve>":
   version: 1.22.12
   resolution: "resolve@patch:resolve@npm%3A1.22.12#optional!builtin<compat/resolve>::version=1.22.12&hash=c3c19d"
@@ -16856,6 +16914,20 @@ __metadata:
   bin:
     resolve: bin/resolve
   checksum: 10/f80ad2c2b6820331cbe079198a184ffce322cfeca140065118066276bc08b03d5fa2c1ce652aeb584ec74050d1f656f46f034cc0dd9300452c5ab7866907f8c0
+  languageName: node
+  linkType: hard
+
+"resolve@patch:resolve@npm%3A1.22.14#optional!builtin<compat/resolve>":
+  version: 1.22.14
+  resolution: "resolve@patch:resolve@npm%3A1.22.14#optional!builtin<compat/resolve>::version=1.22.14&hash=c3c19d"
+  dependencies:
+    es-errors: "npm:^1.3.0"
+    is-core-module: "npm:^2.18.0"
+    path-parse: "npm:^1.0.7"
+    supports-preserve-symlinks-flag: "npm:^1.0.0"
+  bin:
+    resolve: bin/resolve
+  checksum: 10/6b820a38b72e2e29a76e29ea6c8f6a77e5fecd5957135809aa1ee587fbf3b7f36efc570bd69fb6c84362484127eda41eed3bfbd52069edd45a113cc7ddb6f669
   languageName: node
   linkType: hard
 
